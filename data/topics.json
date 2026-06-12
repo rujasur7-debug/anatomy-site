@@ -1,0 +1,811 @@
+{
+  "1": {
+    "id": 1,
+    "title": {
+      "en": "1st Grade",
+      "ru": "1 курс",
+      "uz": "1-kurs"
+    },
+    "description": {
+      "en": "Full first-year anatomy program for both semesters.",
+      "ru": "Полная анатомическая программа первого курса на два семестра.",
+      "uz": "Birinchi kursning to'liq anatomiya dasturi ikki semestr uchun."
+    },
+    "status": {
+      "en": "Available",
+      "ru": "Доступно",
+      "uz": "Mavjud"
+    },
+    "subjects": [
+      {
+        "id": "osteology",
+        "name": {
+          "en": "Osteology",
+          "ru": "Остеология",
+          "uz": "Osteologiya"
+        },
+        "topics": [
+          {
+            "id": "osteology-1",
+            "name": {
+              "en": "Anatomical terminology and vertebral column",
+              "ru": "Анатомическая терминология и позвоночник",
+              "uz": "Anatomik terminologiya va umurtqa pog'onasi"
+            },
+            "description": {
+              "en": "Introduction to bone vocabulary, vertebral anatomy and body axis.",
+              "ru": "Введение в костную терминологию, строение позвонков и ось тела.",
+              "uz": "Suyak terminologiyasi, umurtqa tiklanishi va tana o'qi bilan tanishish."
+            },
+            "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=vertebral+column+anatomy"
+          },
+          {
+            "id": "osteology-2",
+            "name": {
+              "en": "Ribs, sternum, clavicle and scapula",
+              "ru": "Рёбра, грудина, ключица и лопатка",
+              "uz": "Qovurg'a, ko'krak suyak, klavikula va lopatka"
+            },
+            "description": {
+              "en": "Study the bones that form the thoracic cage and shoulder girdle.",
+              "ru": "Изучение костей, образующих грудную клетку и плечевой пояс.",
+              "uz": "Ko'krak qafasi va yelka kamarini tashkil etuvchi suyaklar."
+            },
+            "image": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=rib+sternum+clavicle+scapula+anatomy"
+          },
+          {
+            "id": "osteology-3",
+            "name": {
+              "en": "Shoulder, wrist, elbow and hand bones",
+              "ru": "Кости плеча, запястья, локтя и кисти",
+              "uz": "Yelka, bilak, tirsak va qo'l suyaklari"
+            },
+            "description": {
+              "en": "Overview of the bones in the upper limb and their positions.",
+              "ru": "Обзор костей верхней конечности и их расположения.",
+              "uz": "Ustki a'zo suyaklari va ularning joylashuvi haqida nazariy taqdimot."
+            },
+            "image": "https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=upper+limb+bones+anatomy"
+          },
+          {
+            "id": "osteology-4",
+            "name": {
+              "en": "Pelvis, tibia, fibula and foot bones",
+              "ru": "Кости таза, большеберцовая, малоберцовая и кости стопы",
+              "uz": "Pelvis, tibia, fibula va oyoq suyaklari"
+            },
+            "description": {
+              "en": "Learn the lower limb and pelvic bone anatomy.",
+              "ru": "Изучение анатомии костей нижней конечности и таза.",
+              "uz": "Pastki a'zo va pelvis suyaklari anatomiyasini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1508182318395-5ec39fbb6318?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=pelvis+tibia+fibula+foot+anatomy"
+          },
+          {
+            "id": "osteology-5",
+            "name": {
+              "en": "Frontal, parietal and occipital bones",
+              "ru": "Лобная, теменная и затылочные кости",
+              "uz": "Peshona, temir va oksipital suyaklar"
+            },
+            "description": {
+              "en": "Study important skull bones and their landmarks.",
+              "ru": "Изучение важных костей черепа и их ориентиров.",
+              "uz": "Kalla suyaklarining muhim qismlari va belgilari haqida o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1534854638093-bada1813ca07?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=skull+frontal+parietal+occipital+anatomy"
+          },
+          {
+            "id": "osteology-6",
+            "name": {
+              "en": "Sphenoid, temporal and ethmoid bones",
+              "ru": "Клиновидная, височная и решетчатые кости",
+              "uz": "Sfenoid, tempiyal va etmoid suyaklar"
+            },
+            "description": {
+              "en": "Learn the bones that form the central skull base.",
+              "ru": "Изучение костей, образующих центральное основание черепа.",
+              "uz": "Kallaning markaziy asosini tashkil etuvchi suyaklarni o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1534854638093-bada1813ca07?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=sphenoid+temporal+ethmoid+anatomy"
+          },
+          {
+            "id": "osteology-7",
+            "name": {
+              "en": "Upper and lower jaw anatomy",
+              "ru": "Строение верхней и нижней челюсти",
+              "uz": "Yuqori va pastki jag' anatomiyasi"
+            },
+            "description": {
+              "en": "Understand the structure of the maxilla and mandible.",
+              "ru": "Понимание строения верхней и нижней челюсти.",
+              "uz": "Yuquori va pastki jag' tuzilishini tushunish."
+            },
+            "image": "https://images.unsplash.com/photo-1513267048330-720ad4dfc72b?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=maxilla+mandible+anatomy"
+          },
+          {
+            "id": "osteology-8",
+            "name": {
+              "en": "Facial bones and vomer",
+              "ru": "Кости лица и сошник",
+              "uz": "Yuz suyaklari va vomer"
+            },
+            "description": {
+              "en": "Review the facial bones and their developmental features.",
+              "ru": "Обзор лицевых костей и их особенностей развития.",
+              "uz": "Yuz suyaklari va ularning rivojlanish xususiyatlari haqida ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=facial+bones+anatomy"
+          },
+          {
+            "id": "osteology-9",
+            "name": {
+              "en": "Cranial base, orbit and nasal cavity",
+              "ru": "Основание черепа, глазница и носовая полость",
+              "uz": "Kalla asosi, ko'z oyagi va burun bo'shlig'i"
+            },
+            "description": {
+              "en": "Study the base of the skull and adjacent cavities.",
+              "ru": "Изучение основания черепа и прилегающих полостей.",
+              "uz": "Kallaning asosini va atrofdagi bo'shliqlarni o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1515791968678-8ec5f5f0c5a2?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=cranial+base+orbit+nasal+cavity+anatomy"
+          }
+        ]
+      },
+      {
+        "id": "arthrosyndesmology",
+        "name": {
+          "en": "Arthrosyndesmology",
+          "ru": "Артросиндесмология",
+          "uz": "Artrosindesmologiya"
+        },
+        "topics": [
+          {
+            "id": "arthro-10",
+            "name": {
+              "en": "Joints, ligaments and intervertebral discs",
+              "ru": "Суставы, связки и межпозвоночные диски",
+              "uz": "Bo'g'imlar, bog'lamlar va umurtqa oraliq disklari"
+            },
+            "description": {
+              "en": "Understand joint structure, classification and spinal support.",
+              "ru": "Понимание структуры суставов, их классификации и поддержки позвоночника.",
+              "uz": "Bo'g'imlar tuzilishi, tasnifi va umurtqa suyaklarini qo'llab-quvvatlashni tushunish."
+            },
+            "image": "https://images.unsplash.com/photo-1549576490-b0b4831ef60a?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=joints+ligaments+anatomy"
+          },
+          {
+            "id": "arthro-11",
+            "name": {
+              "en": "Rib and sternum connections",
+              "ru": "Соединение рёбер с позвоночником и грудиной",
+              "uz": "Qovurg'alar umurtqa va ko'krak suyagi bilan bog'lanishi"
+            },
+            "description": {
+              "en": "Review thoracic cage joints, ligaments and rib forms.",
+              "ru": "Обзор суставов грудной клетки, связок и форм рёбер.",
+              "uz": "Ko'krak qafasi bo'g'imlari, bog'lamlari va qovurg'alarning shakllarini ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=costovertebral+and+costosternal+anatomy"
+          },
+          {
+            "id": "arthro-12",
+            "name": {
+              "en": "Shoulder, forearm and hand joints",
+              "ru": "Суставы плеча, предплечья и кисти",
+              "uz": "Yelka, tirsak va qo'l bo'g'imlari"
+            },
+            "description": {
+              "en": "Learn upper limb joint anatomy, movement and ligaments.",
+              "ru": "Изучение анатомии суставов верхней конечности, движений и связок.",
+              "uz": "Yuqori a'zo bo'g'imlari anatomiyasi, harakatlari va bog'lamlarini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=shoulder+and+elbow+joint+anatomy"
+          }
+        ]
+      },
+      {
+        "id": "myology",
+        "name": {
+          "en": "Myology",
+          "ru": "Миология",
+          "uz": "Miologiya"
+        },
+        "topics": [
+          {
+            "id": "myology-1",
+            "name": {
+              "en": "Pelvic bone connections and hip joint",
+              "ru": "Соединение костей таза, тазобедренный сустав",
+              "uz": "Tayanch suyaklari bog'lanishi va son bo'g'imi"
+            },
+            "description": {
+              "en": "Study pelvic articulations and the hip joint structure.",
+              "ru": "Изучение тазовых сочленений и строения тазобедренного сустава.",
+              "uz": "Pelvis bog'lanishlari va son bo'g'imining tuzilishini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=hip+joint+anatomy"
+          },
+          {
+            "id": "myology-2",
+            "name": {
+              "en": "Foot bone connections and cranial sutures",
+              "ru": "Соединение костей стопы, швы черепа и ВНЧС",
+              "uz": "Oyoq suyaklari bog'lanishi, bosh suvlari va TMJ"
+            },
+            "description": {
+              "en": "Learn the foot joints, knee and ankle ligaments, cranial sutures and TMJ.",
+              "ru": "Изучение суставов стопы, связок колена и голеностопа, швов черепа и ВНЧС.",
+              "uz": "Oyoq bo'g'imlari, tizza va tovon bog'lamlari, bosh suvlari va TMJ haqida o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=foot+ankle+joint+anatomy"
+          },
+          {
+            "id": "myology-3",
+            "name": {
+              "en": "Chest muscles, fascia and diaphragm",
+              "ru": "Грудные мышцы, фасции и диафрагма",
+              "uz": "Ko'krak mushaklari, fascia va diafragma"
+            },
+            "description": {
+              "en": "Review chest muscle groups and the diaphragm.",
+              "ru": "Обзор грудных мышечных групп и диафрагмы.",
+              "uz": "Ko'krak mushaklari guruhlari va diafragmani ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=chest+muscles+anatomy"
+          },
+          {
+            "id": "myology-4",
+            "name": {
+              "en": "Shoulder girdle and abdominal muscles",
+              "ru": "Мышцы плечевого пояса и брюшной стенки",
+              "uz": "Yelka kamari va qorin mushaklari"
+            },
+            "description": {
+              "en": "Study shoulder girdle and abdominal muscle anatomy.",
+              "ru": "Изучение анатомии мышц плечевого пояса и брюшной стенки.",
+              "uz": "Yelka kamari va qorin mushaklari anatomiyasini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=shoulder+girdle+and+abdominal+muscles"
+          },
+          {
+            "id": "myology-5",
+            "name": {
+              "en": "Back muscles and lumbar-thoracic fascia",
+              "ru": "Мышцы спины и пояснично-грудная фасция",
+              "uz": "Orqa mushaklari va bel-ko'krak fasiyasi"
+            },
+            "description": {
+              "en": "Review back muscle layers and the thoracolumbar fascia.",
+              "ru": "Обзор слоев мышц спины и пояснично-грудной фасции.",
+              "uz": "Orqa mushak qatlamlari va bel-ko'krak fasiyasini ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=back+muscles+anatomy"
+          },
+          {
+            "id": "myology-6",
+            "name": {
+              "en": "Arm muscles and fascia",
+              "ru": "Мышцы и фасции плеча и предплечья",
+              "uz": "Bilak va tirsak mushaklari va fascia"
+            },
+            "description": {
+              "en": "Study arm and forearm muscles, origins and attachments.",
+              "ru": "Изучение мышц плеча и предплечья, их начала и прикрепления.",
+              "uz": "Bilak va tirsak mushaklari, ularning boshlanishi va birikmalari haqida o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=arm+muscles+anatomy"
+          },
+          {
+            "id": "myology-7",
+            "name": {
+              "en": "Hand muscles and fascia",
+              "ru": "Мышцы и фасции кисти",
+              "uz": "Qo'l mushaklari va fascia"
+            },
+            "description": {
+              "en": "Review the intrinsic muscles of the hand and their supporting fascia.",
+              "ru": "Обзор собственных мышц кисти и их поддерживающих фасций.",
+              "uz": "Qo'lning ichki mushaklari va ularni qo'llab-quvvatlovchi fascialarni ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=hand+muscles+anatomy"
+          },
+          {
+            "id": "myology-8",
+            "name": {
+              "en": "Pelvic muscles and fascia",
+              "ru": "Тазовые мышцы и фасции",
+              "uz": "Tazaviy mushaklar va fascia"
+            },
+            "description": {
+              "en": "Study the pelvic floor muscles and supporting fascia.",
+              "ru": "Изучение мышц тазового дна и поддерживающих фасций.",
+              "uz": "Tazaviy qavat mushaklari va qo'llab-quvvatlovchi fasiyani o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=pelvic+floor+muscles+anatomy"
+          },
+          {
+            "id": "myology-9",
+            "name": {
+              "en": "Thigh muscles, lacunae and topography",
+              "ru": "Мышцы бедра, лакуны и топография",
+              "uz": "Son mushaklari, lacunae va topografiya"
+            },
+            "description": {
+              "en": "Review the thigh muscular compartments and vascular lacunae.",
+              "ru": "Обзор мышечных компартментов бедра и сосудистых лакун.\n",
+              "uz": "Son mushak kompartimenti va tomir lacunaelarini ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1525097487452-6278ff080c31?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=thigh+muscles+anatomy"
+          },
+          {
+            "id": "myology-10",
+            "name": {
+              "en": "Leg and foot muscles, gastrocnemius topography",
+              "ru": "Мышцы голени и стопы, топография икроножных мышц",
+              "uz": "Oyoq va oyoq mushaklari, gastroknemius topografiyasi"
+            },
+            "description": {
+              "en": "Learn the muscles of the lower leg and foot and their fascia.",
+              "ru": "Изучение мышц голени и стопы и их фасций.",
+              "uz": "Pastki oyoq va oyoq mushaklari hamda ularning fasiyalarini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=leg+muscles+anatomy"
+          },
+          {
+            "id": "myology-11",
+            "name": {
+              "en": "Neck muscles, fascia and triangles",
+              "ru": "Мышцы шеи, фасции и треугольники",
+              "uz": "Bo'yin mushaklari, fascia va burchaklar"
+            },
+            "description": {
+              "en": "Review neck muscle anatomy and the triangles of the neck.",
+              "ru": "Обзор анатомии мышц шеи и треугольников шеи.",
+              "uz": "Bo'yin mushaklari anatomiyasi va bo'yin burchaklarini ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1549576490-b0b4831ef60a?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=neck+triangles+anatomy"
+          },
+          {
+            "id": "myology-12",
+            "name": {
+              "en": "Masticatory and facial muscles",
+              "ru": "Жевательные и лицевые мышцы",
+              "uz": "Chaynash va yuz mushaklari"
+            },
+            "description": {
+              "en": "Learn facial muscle development, function and anomalies.",
+              "ru": "Изучение развития, функции и аномалий лицевых мышц.",
+              "uz": "Yuz mushaklarining rivojlanishi, funksiyasi va anomaliyalarini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1513267048330-720ad4dfc72b?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=masticatory+and+facial+muscles+anatomy"
+          }
+        ]
+      },
+      {
+        "id": "splanchnology",
+        "name": {
+          "en": "Splanchnology",
+          "ru": "Спланхнология",
+          "uz": "Splanknologiya"
+        },
+        "topics": [
+          {
+            "id": "splanchnology-13",
+            "name": {
+              "en": "Oral cavity and teeth",
+              "ru": "Ротовая полость и зубы",
+              "uz": "Og'iz bo'shlig'i va tishlar"
+            },
+            "description": {
+              "en": "Study the mouth, teeth and oral glands.",
+              "ru": "Изучение ротовой полости, зубов и желез.",
+              "uz": "Og'iz bo'shlig'i, tishlar va bezlarni o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1550831107-1553da8c8464?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=oral+cavity+anatomy"
+          },
+          {
+            "id": "splanchnology-14",
+            "name": {
+              "en": "Larynx, esophagus and stomach",
+              "ru": "Гортань, пищевод и желудок",
+              "uz": "Larynyks, qizilo'ngach va oshqozon"
+            },
+            "description": {
+              "en": "Review upper digestive organs and their functions.",
+              "ru": "Обзор верхних пищеварительных органов и их функций.",
+              "uz": "Yuquori hazm organlari va ularning funksiyalarini ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1517971071642-34a2b9de52e1?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=larynx+esophagus+stomach+anatomy"
+          },
+          {
+            "id": "splanchnology-15",
+            "name": {
+              "en": "Stomach structure and topography",
+              "ru": "Строение и топография желудка",
+              "uz": "Oshqozon tuzilishi va topografiyasi"
+            },
+            "description": {
+              "en": "Deepen your knowledge of stomach anatomy and functions.",
+              "ru": "Углубите знания анатомии и функций желудка.",
+              "uz": "Oshqozon anatomiyasi va funktsiyalari haqida bilimlarni chuqurlashtiring."
+            },
+            "image": "https://images.unsplash.com/photo-1510574691398-7c3d111f9302?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=stomach+anatomy+topography"
+          },
+          {
+            "id": "splanchnology-16",
+            "name": {
+              "en": "Small intestine, large intestine and rectum",
+              "ru": "Тонкая кишка, толстая кишка и прямая кишка",
+              "uz": "Ichaklar, qalin ichak va to'g'ri ichak"
+            },
+            "description": {
+              "en": "Study the intestinal tract, its divisions and topography.",
+              "ru": "Изучение кишечного тракта, его отделов и топографии.",
+              "uz": "Ichak yo'li, uning boʻlimlari va topografiyasini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=small+and+large+intestine+anatomy"
+          },
+          {
+            "id": "splanchnology-17",
+            "name": {
+              "en": "Liver, pancreas, spleen and gallbladder",
+              "ru": "Печень, поджелудочная железа, селезёнка и желчный пузырь",
+              "uz": "Jigar, oshqozon osti bezi, taloq va o't pufagi"
+            },
+            "description": {
+              "en": "Review the anatomy of digestive accessory organs.",
+              "ru": "Обзор анатомии вспомогательных органов пищеварения.",
+              "uz": "Hazm qilish yordamchi organlari anatomiyasini ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=liver+pancreas+spleen+anatomy"
+          },
+          {
+            "id": "splanchnology-18",
+            "name": {
+              "en": "Abdominal topography and peritoneum",
+              "ru": "Топография брюшной полости и брюшина",
+              "uz": "Qorin bo'shlig'i topografiyasi va periton"
+            },
+            "description": {
+              "en": "Learn the location of abdominal organs and the peritoneum.",
+              "ru": "Изучение расположения органов брюшной полости и брюшины.",
+              "uz": "Qorin organlarining joylashuvi va peritonni o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=abdominal+topography+peritoneum"
+          },
+          {
+            "id": "splanchnology-19",
+            "name": {
+              "en": "Nasal cavity, larynx and respiratory tracts",
+              "ru": "Носовая полость, гортань и дыхательные пути",
+              "uz": "Burun bo'shlig'i, larynyks va nafas yo'llari"
+            },
+            "description": {
+              "en": "Study the upper respiratory tract and its organs.",
+              "ru": "Изучение верхних дыхательных путей и их органов.",
+              "uz": "Yuoqori nafas yo'llari va ularning organlarini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1549576490-b0b4831ef60a?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=nasal+cavity+larynx+anatomy"
+          },
+          {
+            "id": "splanchnology-20",
+            "name": {
+              "en": "Bronchi, lungs and pleura",
+              "ru": "Бронхи, лёгкие и плевра",
+              "uz": "Bronxlar, o'pkalar va pleura"
+            },
+            "description": {
+              "en": "Review the lower respiratory organs and pleural membranes.",
+              "ru": "Обзор нижних дыхательных органов и плевральных оболочек.",
+              "uz": "Pastki nafas organlari va pleura membranalarini ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1512346814607-7d7014ebb5e5?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=bronchi+lungs+pleura+anatomy"
+          },
+          {
+            "id": "splanchnology-21",
+            "name": {
+              "en": "Thoracic cage boundaries and thyroid glands",
+              "ru": "Границы грудной клетки и щитовидная железа",
+              "uz": "Ko'krak qafasi chegaralari va qalqonsimon bez"
+            },
+            "description": {
+              "en": "Study chest borders and thyroid-parathyroid anatomy.",
+              "ru": "Изучение границ грудной клетки и анатомии щитовидной и паращитовидных желез.",
+              "uz": "Ko'krak qafasining chegaralari va qalqonsimon hamda paratiroid anatomiyasini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=thoracic+cage+and+thyroid+anatomy"
+          },
+          {
+            "id": "splanchnology-22",
+            "name": {
+              "en": "Kidneys, adrenals and urinary tract",
+              "ru": "Почки, надпочечники и мочевыводящие пути",
+              "uz": "Buyraklar, ustki buyrak bezlari va siydik yo'llari"
+            },
+            "description": {
+              "en": "Review the anatomy of urinary organs and adrenal glands.",
+              "ru": "Обзор анатомии мочевых органов и надпочечников.",
+              "uz": "Siydik organlari va ustki buyrak bezlari anatomiyasini ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1496317556649-f930d733eea2?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=kidney+adrenal+urinary+anatomy"
+          },
+          {
+            "id": "splanchnology-23",
+            "name": {
+              "en": "Female reproductive organs",
+              "ru": "Женские половые органы",
+              "uz": "Ayol jinsiy organlari"
+            },
+            "description": {
+              "en": "Study the anatomy of female reproductive organs.",
+              "ru": "Изучение анатомии женских половых органов.",
+              "uz": "Ayol jinsiy organlari anatomiyasini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1513267048330-720ad4dfc72b?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=female+reproductive+anatomy"
+          },
+          {
+            "id": "splanchnology-24",
+            "name": {
+              "en": "Male reproductive organs and perineum",
+              "ru": "Мужские половые органы и промежность",
+              "uz": "Erkak jinsiy organlari va perineum"
+            },
+            "description": {
+              "en": "Review male genital anatomy and the perineal region.",
+              "ru": "Изучение анатомии мужских половых органов и промежности.",
+              "uz": "Erkak jinsiy organlari anatomiyasi va perineumni ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=male+reproductive+anatomy"
+          }
+        ]
+      },
+      {
+        "id": "angiology",
+        "name": {
+          "en": "Angiology",
+          "ru": "Ангиология",
+          "uz": "Angiologiya"
+        },
+        "topics": [
+          {
+            "id": "angio-25",
+            "name": {
+              "en": "Heart structure and circulation",
+              "ru": "Строение сердца и кровообращение",
+              "uz": "Yurak tuzilishi va qon aylanishi"
+            },
+            "description": {
+              "en": "Study the heart layers, chambers and circulation.",
+              "ru": "Изучение слоёв сердца, камер и системы кровообращения.",
+              "uz": "Yurak qatlamlari, kameralar va qon aylanish tizimini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=heart+structure+and+circulation"
+          },
+          {
+            "id": "angio-26",
+            "name": {
+              "en": "Aorta and carotid arteries",
+              "ru": "Аорта и сонные артерии",
+              "uz": "Aorta va bo'yin arteriyalari"
+            },
+            "description": {
+              "en": "Review the aorta and major neck arteries.",
+              "ru": "Обзор аорты и основных сонных артерий.",
+              "uz": "Aorta va asosiy bo'yin arteriyalarini ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=aorta+and+carotid+arteries+anatomy"
+          },
+          {
+            "id": "angio-27",
+            "name": {
+              "en": "Internal carotids and cerebral supply",
+              "ru": "Внутренние сонные артерии и кровоснабжение мозга",
+              "uz": "Ichki bo'yin arteriyalari va miya qon ta'minoti"
+            },
+            "description": {
+              "en": "Study the internal carotids and brain blood supply.",
+              "ru": "Изучение внутренних сонных артерий и кровоснабжения мозга.",
+              "uz": "Ichki bo'yin arteriyalari va miya qon ta'minotini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=internal+carotid+artery+brain+supply"
+          },
+          {
+            "id": "angio-28",
+            "name": {
+              "en": "Subclavian and axillary arteries",
+              "ru": "Подключичные и подмышечные артерии",
+              "uz": "O'murtqa osti va qoltiq arteriyalari"
+            },
+            "description": {
+              "en": "Review the vessels supplying the upper chest and shoulder.",
+              "ru": "Обзор сосудов, питающих верхнюю часть груди и плечо.",
+              "uz": "Yuoqri ko'krak va yelkani ta'minlaydigan tomirlarni ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=subclavian+axillary+artery+anatomy"
+          },
+          {
+            "id": "angio-29",
+            "name": {
+              "en": "Brachial, ulnar and hand arteries",
+              "ru": "Плечевая, локтевая и артерии кисти",
+              "uz": "Brachial, ulnar va qo'l arteriyalari"
+            },
+            "description": {
+              "en": "Study the arterial anatomy of the arm and hand.",
+              "ru": "Изучение артериальной анатомии руки и кисти.",
+              "uz": "Qo'l va qo'l arterial anatomiyasini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=brachial+ulnar+hand+arteries+anatomy"
+          },
+          {
+            "id": "angio-30",
+            "name": {
+              "en": "Thoracic aorta and its branches",
+              "ru": "Грудная аорта и её ветви",
+              "uz": "Ko'krak aortasi va uning filiallari"
+            },
+            "description": {
+              "en": "Review the branches of the thoracic aorta.",
+              "ru": "Обзор ветвей грудной аорты.",
+              "uz": "Ko'krak aortasi filiallarini ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=thoracic+aorta+branches+anatomy"
+          },
+          {
+            "id": "angio-31",
+            "name": {
+              "en": "Abdominal aorta branches and anastomoses",
+              "ru": "Ветви брюшной аорты и анастомозы",
+              "uz": "Qorin aortasi filiallari va anastomozlar"
+            },
+            "description": {
+              "en": "Study the major branches of the abdominal aorta and their anastomoses.",
+              "ru": "Изучение основных ветвей брюшной аорты и их анастомозов.",
+              "uz": "Qorin aortasining asosiy filiallarini va ularning anastomozlarini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=abdominal+aorta+branches+anastomoses"
+          },
+          {
+            "id": "angio-32",
+            "name": {
+              "en": "Aorta division and iliac arteries",
+              "ru": "Деление аорты, подвздошные и бедренная артерии",
+              "uz": "Aorta bo'linishi, iliak va femoral arteriyalar"
+            },
+            "description": {
+              "en": "Learn how the aorta splits into iliac arteries and the femoral artery.",
+              "ru": "Изучение деления аорты на подвздошные артерии и бедренную артерию.",
+              "uz": "Aorta iliak arteriyalarga va femoral arteriyaga qanday bo'linishini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=iliac+and+femoral+artery+anatomy"
+          },
+          {
+            "id": "angio-33",
+            "name": {
+              "en": "Leg muscle blood supply and anastomoses",
+              "ru": "Кровоснабжение мышц голени и анастомозы",
+              "uz": "Oyog' mushaklari qon ta'minoti va anastomozlar"
+            },
+            "description": {
+              "en": "Study the vascular supply of leg muscles and collateral circulation.",
+              "ru": "Изучение кровоснабжения мышц голени и коллатерального кровообращения.",
+              "uz": "Oyog' mushaklarining qon ta'minoti va kollateral aylanishni o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1525097487452-6278ff080c31?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=leg+blood+supply+anatomy"
+          },
+          {
+            "id": "angio-34",
+            "name": {
+              "en": "Superior vena cava and cerebral veins",
+              "ru": "Верхняя полая вена и вены головного мозга",
+              "uz": "Yuqori bo'sh vena va miya venalari"
+            },
+            "description": {
+              "en": "Review the upper venous drainage system.",
+              "ru": "Обзор верхней венозной системы оттока.",
+              "uz": "Yuoqri venoz drenaj tizimini ko'rib chiqish."
+            },
+            "image": "https://images.unsplash.com/photo-1515974259527-85ae560a0d2b?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=superior+vena+cava+anatomy"
+          },
+          {
+            "id": "angio-35",
+            "name": {
+              "en": "Inferior vena cava, leg veins and portal vein",
+              "ru": "Нижняя полая вена, вены голени и воротная вена",
+              "uz": "Pastki bo'sh vena, oyog' venalari va portal vena"
+            },
+            "description": {
+              "en": "Learn the lower venous return and portal circulation.",
+              "ru": "Изучение нижнего венозного оттока и портального кровообращения.",
+              "uz": "Pastki venoz qaytish va portal aylanishni o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1517971071642-34a2b9de52e1?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=inferior+vena+cava+portal+vein+anatomy"
+          },
+          {
+            "id": "angio-36",
+            "name": {
+              "en": "Lymphatic system and capillaries",
+              "ru": "Лимфатическая система и капилляры",
+              "uz": "Limfa tizimi va kapillyarlar"
+            },
+            "description": {
+              "en": "Study the lymphatic vessels, capillaries and their function.",
+              "ru": "Изучение лимфатических сосудов, капилляров и их функции.",
+              "uz": "Limfa tomirlari, kapillyarlar va ularning funksiyasini o'rganish."
+            },
+            "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1200&auto=format&fit=crop",
+            "youtube": "https://www.youtube.com/results?search_query=lymphatic+system+anatomy"
+          }
+        ]
+      }
+    ]
+  },
+  "2": {
+    "id": 2,
+    "title": {
+      "en": "2nd Grade",
+      "ru": "2 курс",
+      "uz": "2-kurs"
+    },
+    "description": {
+      "en": "Second semester modules are coming soon.",
+      "ru": "Модули второго семестра скоро будут доступны.",
+      "uz": "Ikkinchi semestr modullari tez orada."
+    },
+    "status": {
+      "en": "Soon",
+      "ru": "Скоро",
+      "uz": "Tez orada"
+    },
+    "subjects": []
+  }
+}
