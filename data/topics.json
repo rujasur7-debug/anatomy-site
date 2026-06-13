@@ -354,7 +354,7 @@
             },
             "description": {
               "en": "Review the thigh muscular compartments and vascular lacunae.",
-              "ru": "Обзор мышечных компартментов бедра и сосудистых лакун.\n",
+              "ru": "Обзор мышечных компартментов бедра и сосудистых лакун.",
               "uz": "Son mushak kompartimenti va tomir lacunaelarini ko'rib chiqish."
             },
             "image": "https://images.unsplash.com/photo-1525097487452-6278ff080c31?q=80&w=1200&auto=format&fit=crop",
@@ -797,15 +797,386 @@
       "uz": "2-kurs"
     },
     "description": {
-      "en": "Second semester modules are coming soon.",
-      "ru": "Модули второго семестра скоро будут доступны.",
-      "uz": "Ikkinchi semestr modullari tez orada."
+      "en": "Advanced neuroanatomy, cranial nerves, and sensory systems - complete 24-topic course",
+      "ru": "Продвинутая нейроанатомия, черепные нервы и сенсорные системы - полный курс из 24 тем",
+      "uz": "Ilg'or neyroanatomiya, bosh miya nervlari va sensor tizimlar - 24 mavzudan iborat to'liq kurs"
     },
     "status": {
-      "en": "Soon",
-      "ru": "Скоро",
-      "uz": "Tez orada"
+      "en": "Available",
+      "ru": "Доступно",
+      "uz": "Mavjud"
     },
-    "subjects": []
+    "subjects": [
+      {
+        "id": "neuroanatomy",
+        "name": {
+          "en": "Neuroanatomy and Sensory Systems",
+          "ru": "Нейроанатомия и сенсорные системы",
+          "uz": "Neyroanatomiya va sensor tizimlar"
+        },
+        "topics": [
+          {
+            "id": "neuro-1",
+            "name": {
+              "en": "Functional anatomy of the central nervous system. Spinal cord and its age-related characteristics",
+              "ru": "Функциональная анатомия центральной нервной системы. Спинной мозг и его возрастные особенности",
+              "uz": "Markaziy asab tizimining funksional anatomiyasi. Orqa miya va uning yoshga oid xususiyatlari"
+            },
+            "description": {
+              "en": "CNS functional anatomy, spinal cord structure, white and gray matter, ascending and descending tracts, spinal reflexes, age-related changes in spinal cord morphology and function.",
+              "ru": "Функциональная анатомия ЦНС, структура спинного мозга, белое и серое вещество, восходящие и нисходящие пути, спинальные рефлексы, возрастные изменения морфологии и функции спинного мозга.",
+              "uz": "MAT funksional anatomiyasi, orqa miya tuzilishi, oq va kulrang modda, ko'tariluvchi va tushuvchi yo'llar, spinal reflekslar, orqa miya morfologiyasi va funksiyasining yoshga oid o'zgarishlari."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=spinal+cord+anatomy"
+          },
+          {
+            "id": "neuro-2",
+            "name": {
+              "en": "General information about the brain. The base of the brain. Exit sites of the 12 pairs of cranial nerves",
+              "ru": "Общая информация о головном мозге. Основание мозга. Места выхода 12 пар черепных нервов",
+              "uz": "Miya haqida umumiy ma'lumot. Miyaning asosi. 12 juft bosh miya nervlarining chiqish joylari"
+            },
+            "description": {
+              "en": "Brain anatomy overview, major divisions (forebrain, midbrain, hindbrain), brain base structures, cranial nerve nuclei and exit foramina, clinical correlations of cranial nerve lesions.",
+              "ru": "Обзор анатомии мозга, основные отделы (передний, средний, задний мозг), структуры основания мозга, ядра черепных нервов и отверстия выхода, клинические корреляции поражений черепных нервов.",
+              "uz": "Miya anatomiyasi, asosiy bo'linmalar (old, o'rta, orqa miya), miya asosi tuzilmalari, bosh miya nerv yadrolari va chiqish teshiklari, bosh miya nerv shikastlanishlarining klinik korrelyatsiyalari."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=brain+base+anatomy"
+          },
+          {
+            "id": "neuro-3",
+            "name": {
+              "en": "The medulla oblongata and pons. Their structure and age-related characteristics",
+              "ru": "Продолговатый мозг и мост. Их структура и возрастные особенности",
+              "uz": "Uzunchoq miya va ko'prik. Ularning tuzilishi va yoshga oid xususiyatlari"
+            },
+            "description": {
+              "en": "Medulla oblongata external and internal structure, cranial nerve nuclei (IX, X, XI, XII), pyramids, olives, decussation of pyramids. Pons anatomy, pontine nuclei, middle cerebellar peduncles. Vital centers (respiratory, cardiovascular), age-related changes.",
+              "ru": "Наружное и внутреннее строение продолговатого мозга, ядра черепных нервов (IX, X, XI, XII), пирамиды, оливы, перекрест пирамид. Анатомия моста, ядра моста, средние мозжечковые ножки. Жизненно важные центры (дыхательный, сердечно-сосудистый), возрастные изменения.",
+              "uz": "Uzunchoq miyaning tashqi va ichki tuzilishi, bosh miya nerv yadrolari (IX, X, XI, XII), piramidalar, zaytunlar, piramidalar chigali. Ko'prik anatomiyasi, ko'prik yadrolari, o'rta serebellar pedunkullar. Hayotiy markazlar (nafas, yurak-tomir), yoshga oid o'zgarishlar."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=medulla+oblongata+and+pons"
+          },
+          {
+            "id": "neuro-4",
+            "name": {
+              "en": "Cerebellum structure and age-related features",
+              "ru": "Структура мозжечка и возрастные особенности",
+              "uz": "Miyacha tuzilishi va yoshga oid xususiyatlari"
+            },
+            "description": {
+              "en": "Cerebellar anatomy: hemispheres, vermis, folia, cerebellar peduncles (superior, middle, inferior). Cerebellar cortex layers, deep nuclei (dentate, emboliform, globose, fastigial). Cerebellar function in motor coordination, balance, and motor learning. Age-related changes in cerebellar volume and function.",
+              "ru": "Анатомия мозжечка: полушария, червь, листки, мозжечковые ножки (верхние, средние, нижние). Слои коры мозжечка, глубокие ядра (зубчатое, пробковидное, шаровидное, ядро шатра). Функция мозжечка в моторной координации, равновесии и моторном обучении. Возрастные изменения объема и функции мозжечка.",
+              "uz": "Miyacha anatomiyasi: yarimsharlar, qurt, bargchalar, serebellar pedunkullar (yuqori, o'rta, pastki). Miyacha po'stlog'i qatlamlari, chuqur yadrolar (tishsimon, emboliform, globus, fastigial). Miyachaning motor koordinatsiya, muvozanat va motor o'rganishdagi funktsiyasi. Miyacha hajmi va funktsiyasining yoshga oid o'zgarishlari."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=cerebellum+anatomy"
+          },
+          {
+            "id": "neuro-5",
+            "name": {
+              "en": "IV ventricle, rhomboid fossa. Location of the cranial nerve nuclei in the rhomboid fossa",
+              "ru": "IV желудочек, ромбовидная ямка. Расположение ядер черепных нервов в ромбовидной ямке",
+              "uz": "IV qorincha, rombsimon chuqurcha. Bosh miya nerv yadrolarining rombsimon chuqurchada joylashishi"
+            },
+            "description": {
+              "en": "Fourth ventricle anatomy: roof, floor (rhomboid fossa), lateral recesses, foramina (Luschka, Magendie). Rhomboid fossa topography, location of cranial nerve nuclei (somatic motor, visceral motor, sensory). CSF circulation pathways and age-related changes.",
+              "ru": "Анатомия IV желудочка: крыша, дно (ромбовидная ямка), латеральные карманы, отверстия (Люшка, Мажанди). Топография ромбовидной ямки, расположение ядер черепных нервов (соматические двигательные, вегетативные двигательные, чувствительные). Пути циркуляции спинномозговой жидкости и возрастные изменения.",
+              "uz": "IV qorincha anatomiyasi: tom, tub (rombsimon chuqurcha), lateral chuqurchalar, teshiklar (Lushka, Majandi). Rombsimon chuqurcha topografiyasi, bosh miya nerv yadrolarining joylashishi (somatik motor, vegetativ motor, sensor). Bosh miya omurilik suyuqligi aylanish yo'llari va yoshga oid o'zgarishlar."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=fourth+ventricle+anatomy"
+          },
+          {
+            "id": "neuro-6",
+            "name": {
+              "en": "Structure of the midbrain and age-related characteristics",
+              "ru": "Строение среднего мозга и возрастные особенности",
+              "uz": "O'rta miyaning tuzilishi va yoshga oid xususiyatlari"
+            },
+            "description": {
+              "en": "Midbrain anatomy: tectum (superior and inferior colliculi), tegmentum, cerebral peduncles, substantia nigra, red nucleus, periaqueductal gray. Cranial nerve nuclei (III, IV). Visual and auditory reflexes, age-related pigmentation changes in substantia nigra (Parkinson's disease correlation).",
+              "ru": "Анатомия среднего мозга: крыша (верхние и нижние холмики), покрышка, ножки мозга, черная субстанция, красное ядро, околоводопроводное серое вещество. Ядра черепных нервов (III, IV). Зрительные и слуховые рефлексы, возрастные изменения пигментации в черной субстанции (корреляция с болезнью Паркинсона).",
+              "uz": "O'rta miya anatomiyasi: tom (yuqori va pastki do'mboqlar), tegmentum, miya pedunkullari, qora modda, qizil yadro, periakveduktal kulrang modda. Bosh miya nerv yadrolari (III, IV). Ko'rish va eshitish reflekslari, qora moddada yoshga oid pigmentatsiya o'zgarishlari (Parkinson kasalligi bilan bog'liq)."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=midbrain+anatomy"
+          },
+          {
+            "id": "neuro-7",
+            "name": {
+              "en": "The structure of the diencephalon. The thalami. The hypothalamus, the third ventricle. Age-related features",
+              "ru": "Строение промежуточного мозга. Таламусы. Гипоталамус, третий желудочек. Возрастные особенности",
+              "uz": "Oraliq miyaning tuzilishi. Talamuslar. Gipotalamus, uchinchi qorincha. Yoshga oid xususiyatlar"
+            },
+            "description": {
+              "en": "Diencephalon: thalamus (nuclei and functions), hypothalamus (homeostatic regulation, pituitary connection), epithalamus (pineal gland), subthalamus. Third ventricle anatomy and CSF circulation. Age-related changes in thalamic volume, hypothalamic function (thermoregulation, circadian rhythms).",
+              "ru": "Промежуточный мозг: таламус (ядра и функции), гипоталамус (гомеостатическая регуляция, связь с гипофизом), эпиталамус (шишковидное тело), субталамус. Анатомия третьего желудочка и циркуляция спинномозговой жидкости. Возрастные изменения объема таламуса, функции гипоталамуса (терморегуляция, циркадные ритмы).",
+              "uz": "Oraliq miya: talamus (yadrolari va funksiyalari), gipotalamus (gomeostatik regulyatsiya, gipofiz bilan bog'liq), epitlamus (epifiz), subtalamus. Uchinchi qorincha anatomiyasi va BOS aylanishi. Talamus hajmining yoshga oid o'zgarishlari, gipotalamus funksiyasi (termoregulyatsiya, sirkadiyal ritmlar)."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=diencephalon+anatomy"
+          },
+          {
+            "id": "neuro-8",
+            "name": {
+              "en": "The telencephalon and its age-related characteristics. White matter of the hemispheres",
+              "ru": "Конечный мозг и его возрастные особенности. Белое вещество полушарий",
+              "uz": "So'nggi miya va uning yoshga oid xususiyatlari. Yarimsharlarning oq moddasi"
+            },
+            "description": {
+              "en": "Telencephalon: cerebral hemispheres, cerebral cortex (lobes, gyri, sulci), basal ganglia (caudate, putamen, globus pallidus). White matter tracts: commissural (corpus callosum), association (arcuate, cingulum), projection (internal capsule). Age-related changes in cortical thickness, white matter integrity (myelination, leukoaraiosis).",
+              "ru": "Конечный мозг: полушария головного мозга, кора головного мозга (доли, извилины, борозды), базальные ганглии (хвостатое ядро, скорлупа, бледный шар). Пути белого вещества: комиссуральные (мозолистое тело), ассоциативные (дугообразные, пояс), проекционные (внутренняя капсула). Возрастные изменения толщины коры, целостности белого вещества (миелинизация, лейкоареоз).",
+              "uz": "So'nggi miya: miya yarimsharlari, miya po'stlog'i (bo'laklar, qaytarmalar, egatlar), bazal gangliyalar (kaudat, putamen, globus pallidus). Oq modda yo'llari: komissural (kalloz tanasi), assotsiativ (arkuat, singulum), proyeksion (ichki kapsula). Po'stlog qalinligining yoshga oid o'zgarishlari, oq modda yaxlitligi (miyelinizatsiya, leykoareoz)."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=telencephalon+anatomy"
+          },
+          {
+            "id": "neuro-9",
+            "name": {
+              "en": "Basal ganglia. Lateral ventricles",
+              "ru": "Базальные ганглии. Боковые желудочки",
+              "uz": "Bazal gangliyalar. Yon qorinchalar"
+            },
+            "description": {
+              "en": "Basal ganglia: caudate nucleus, putamen, globus pallidus, subthalamic nucleus, substantia nigra. Motor loops (direct and indirect pathways), clinical correlations (Parkinson's, Huntington's, hemiballismus). Lateral ventricles: anatomy, horns (anterior, posterior, inferior), choroid plexus, CSF production and flow.",
+              "ru": "Базальные ганглии: хвостатое ядро, скорлупа, бледный шар, субталамическое ядро, черная субстанция. Двигательные петли (прямой и непрямой пути), клинические корреляции (болезнь Паркинсона, хорея Гентингтона, гемибаллизм). Боковые желудочки: анатомия, рога (передний, задний, нижний), сосудистое сплетение, продукция и циркуляция спинномозговой жидкости.",
+              "uz": "Bazal gangliyalar: kaudat yadrosi, putamen, globus pallidus, subtalamik yadro, qora modda. Motor halqalar (to'g'ri va bilvosita yo'llar), klinik korrelyatsiyalar (Parkinson, Xantington, hemiballizm). Yon qorinchalar: anatomiyasi, shoxlar (old, orqa, pastki), xoroid pleksus, BOS ishlab chiqarish va oqimi."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=basal+ganglia+anatomy"
+          },
+          {
+            "id": "neuro-10",
+            "name": {
+              "en": "The cerebral cortex, its relief. Sulci and convolutions. The location of centers in the cortex. The membranes of the brain",
+              "ru": "Кора головного мозга, ее рельеф. Борозды и извилины. Расположение центров в коре. Оболочки мозга",
+              "uz": "Miya po'stlog'i, uning relyefi. Egat va qaytarmalar. Markazlarning po'stlogda joylashishi. Miya pardalari"
+            },
+            "description": {
+              "en": "Cerebral cortex: sulci (central, lateral, parieto-occipital), gyri (precentral, postcentral, superior temporal). Brodmann areas and functional localization (motor, sensory, visual, auditory, language). Meninges: dura mater (falx cerebri, tentorium cerebelli), arachnoid mater, pia mater. Subarachnoid space, cisterns, dural sinuses. Age-related meningeal changes.",
+              "ru": "Кора головного мозга: борозды (центральная, латеральная, теменно-затылочная), извилины (предцентральная, постцентральная, верхняя височная). Поля Бродмана и функциональная локализация (двигательная, сенсорная, зрительная, слуховая, речевая). Мозговые оболочки: твердая (серп большого мозга, намет мозжечка), паутинная, мягкая. Субарахноидальное пространство, цистерны, венозные синусы. Возрастные изменения мозговых оболочек.",
+              "uz": "Miya po'stlog'i: egatlar (markaziy, lateral, parietal-oksipital), qaytarmalar (premarkaziy, postmarkaziy, yuqori temporal). Brodman maydonlari va funksional lokalizatsiya (motor, sensor, ko'rish, eshitish, nutq). Miya pardalari: dura mater (falx cerebri, tentorium cerebelli), arachnoidea, pia mater. Subaraknoid bo'shliq, sisternalar, venoz sinuslar. Miya pardalarining yoshga oid o'zgarishlari."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=cerebral+cortex+anatomy"
+          },
+          {
+            "id": "neuro-11",
+            "name": {
+              "en": "Simple reflex arc. Sensory pathways",
+              "ru": "Простая рефлекторная дуга. Сенсорные пути",
+              "uz": "Oddiy refleks yoyi. Sezuvchi yo'llar"
+            },
+            "description": {
+              "en": "Reflex arc: receptor, afferent neuron, integration center, efferent neuron, effector. Monosynaptic and polysynaptic reflexes. Sensory pathways: spinothalamic tract (pain, temperature, crude touch), dorsal column-medial lemniscus pathway (fine touch, vibration, proprioception), spinocerebellar tracts (unconscious proprioception). Clinical correlations (Brown-Séquard syndrome, syringomyelia).",
+              "ru": "Рефлекторная дуга: рецептор, афферентный нейрон, центр интеграции, эфферентный нейрон, эффектор. Моносинаптические и полисинаптические рефлексы. Сенсорные пути: спиноталамический тракт (боль, температура, грубое прикосновение), путь задних столбов-медиальной петли (тонкое прикосновение, вибрация, проприоцепция), спиномозжечковые тракты (бессознательная проприоцепция). Клинические корреляции (синдром Браун-Секара, сирингомиелия).",
+              "uz": "Refleks yoyi: retseptor, afferent neyron, integrasiya markazi, efferent neyron, effektor. Monosinaptik va polisinaptik reflekslar. Sensor yo'llar: spinotalamik trakt (og'riq, harorat, qo'pol teginish), orqa ustun-medial lemnisk yo'li (nozik teginish, tebranish, propriosepsiya), spinoserebellar traktlar (ong osti propriosepsiya). Klinik korrelyatsiyalar (Brown-Séquard sindromi, siringomieliya)."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=sensory+pathways+anatomy"
+          },
+          {
+            "id": "neuro-12",
+            "name": {
+              "en": "Motor pathways",
+              "ru": "Двигательные пути",
+              "uz": "Harakat yo'llari"
+            },
+            "description": {
+              "en": "Motor pathways: corticospinal tract (pyramidal) - lateral and anterior, corticobulbar tract. Extrapyramidal tracts: rubrospinal, reticulospinal, vestibulospinal, tectospinal. Upper motor neuron vs lower motor neuron lesions. Clinical correlations: hemiplegia, paraplegia, quadriplegia, spasticity vs flaccidity, Babinski sign, spinal shock, and age-related changes in motor function.",
+              "ru": "Двигательные пути: кортикоспинальный тракт (пирамидный) — латеральный и передний, кортикобульбарный тракт. Экстрапирамидные тракты: руброспинальный, ретикулоспинальный, вестибулоспинальный, тектоспинальный. Поражения верхнего и нижнего мотонейрона. Клинические корреляции: гемиплегия, параплегия, квадриплегия, спастичность и вялость, симптом Бабинского, спинальный шок, возрастные изменения двигательной функции.",
+              "uz": "Motor yo'llar: kortikospinal trakt (piramidal) - lateral va oldingi, kortikobulbar trakt. Ekstrapiramidal traktlar: rubrospinal, retikulospinal, vestibulospinal, tektospinal. Yuqori va pastki motor neyron shikastlanishlari. Klinik korrelyatsiyalar: hemiplegiya, paraplegiya, kvadriplegiya, spastiklik va flaksidlik, Babinski belgisi, spinal shok, motor funktsiyaning yoshga oid o'zgarishlari."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=motor+pathways+anatomy"
+          },
+          {
+            "id": "neuro-13",
+            "name": {
+              "en": "Formation of cerebral nerves. I, II, III pairs of cerebral nerves",
+              "ru": "Формирование черепных нервов. I, II, III пары черепных нервов",
+              "uz": "Bosh miya nervlarining shakllanishi. I, II, III juft bosh miya nervlari"
+            },
+            "description": {
+              "en": "Embryonic development of cranial nerves. Olfactory nerve (I): olfactory epithelium, olfactory bulb, pathways, anosmia. Optic nerve (II): retinal development, optic chiasm, optic tract, visual fields, visual pathway lesions. Oculomotor nerve (III): nucleus, course, extraocular muscles (medial rectus, superior rectus, inferior rectus, inferior oblique), levator palpebrae, parasympathetic fibers (pupillary constriction). Clinical: oculomotor palsy.",
+              "ru": "Эмбриональное развитие черепных нервов. Обонятельный нерв (I): обонятельный эпителий, обонятельная луковица, пути, аносмия. Зрительный нерв (II): развитие сетчатки, зрительный перекрест, зрительный тракт, поля зрения, поражения зрительного пути. Глазодвигательный нерв (III): ядро, ход, глазодвигательные мышцы, парасимпатические волокна. Клиника: паралич глазодвигательного нерва.",
+              "uz": "Bosh miya nervlarining embrional rivojlanishi. Hid bilish nervi (I): hid bilish epiteliysi, hid bilish so'rg'ichi, yo'llar, anosmiya. Ko'rish nervi (II): retinal rivojlanish, ko'rish chigali, ko'rish yo'llari, ko'rish maydonlari. Ko'z harakatlantiruvchi nerv (III): yadrosi, yo'nalishi, ko'z harakat mushaklari, parasimpatik tolalar. Klinik: oculomotor falaj."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=cranial+nerves+I+II+III"
+          },
+          {
+            "id": "neuro-14",
+            "name": {
+              "en": "Formation of cerebral nerves. IV, VI, XII pairs of cerebral nerves",
+              "ru": "Формирование черепных нервов. IV, VI, XII пары черепных нервов",
+              "uz": "Bosh miya nervlarining shakllanishi. IV, VI, XII juft bosh miya nervlari"
+            },
+            "description": {
+              "en": "Trochlear nerve (IV): nucleus, course (only cranial nerve to exit dorsally), superior oblique muscle, clinical trochlear palsy (vertical diplopia, head tilt). Abducens nerve (VI): nucleus in pons, lateral rectus muscle, clinical abducens palsy (medial deviation of eye). Hypoglossal nerve (XII): nucleus, course, intrinsic and extrinsic tongue muscles, clinical hypoglossal palsy (tongue deviation toward affected side, atrophy, fasciculations).",
+              "ru": "Блоковый нерв (IV): ядро, ход (единственный черепной нерв, выходящий дорсально), верхняя косая мышца, клиника паралича блокового нерва (вертикальная диплопия, наклон головы). Отводящий нерв (VI): ядро в мосту, латеральная прямая мышца, клиника паралича отводящего нерва (медиальное отклонение глаза). Подъязычный нерв (XII): ядро, ход, мышцы языка, клиника паралича подъязычного нерва (отклонение языка в пораженную сторону, атрофия, фасцикуляции).",
+              "uz": "Bloksimon nerv (IV): yadrosi, yo'nalishi (dorsal chiqadigan yagona bosh miya nervi), yuqori qiyshiq mushak, klinik falaj (vertikal diplopiya, boshning egilishi). Chetlatuvchi nerv (VI): ko'prik yadrosi, lateral to'g'ri mushak, klinik falaj (ko'zning medial og'ishi). Til osti nervi (XII): yadrosi, yo'nalishi, til mushaklari, klinik falaj (tilning shikastlangan tomonga og'ishi, atrofiya, fastsikulyatsiyalar)."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=cranial+nerves+IV+VI+XII"
+          },
+          {
+            "id": "neuro-15",
+            "name": {
+              "en": "Trigeminal autonomic nerve. Trigeminal ganglia. VIII pair of cerebral nerves",
+              "ru": "Тройничный вегетативный нерв. Тройничный ганглий. VIII пара черепных нервов",
+              "uz": "Uch shoxli avtonom nerv. Uch shoxli gangliya. VIII juft bosh miya nervi"
+            },
+            "description": {
+              "en": "Trigeminal nerve (V): three divisions (ophthalmic V1, maxillary V2, mandibular V3), trigeminal ganglion (semilunar/Gasserian), nuclei (mesencephalic, principal sensory, spinal). Motor root to muscles of mastication. Trigeminal neuralgia (tic douloureux). Vestibulocochlear nerve (VIII): vestibular (balance) and cochlear (hearing) components, pathways, clinical correlation (vertigo, nystagmus, sensorineural hearing loss).",
+              "ru": "Тройничный нерв (V): три ветви (глазной V1, верхнечелюстной V2, нижнечелюстной V3), тройничный ганглий (полулунный/Гассеров), ядра. Двигательный корешок к жевательным мышцам. Тройничная невралгия. Преддверно-улитковый нерв (VIII): вестибулярный (равновесие) и улитковый (слух) компоненты, пути, клиническая корреляция (головокружение, нистагм, нейросенсорная тугоухость).",
+              "uz": "Uch shoxli nerv (V): uch tarmoq (oftalmik V1, maksiller V2, mandibulyar V3), uch shoxli gangliya, yadrolari. Motor ildiz chaynash mushaklariga. Uch shoxli nevralgiya. Vestibulokoxlear nerv (VIII): vestibulyar (muvozanat) va koxlear (eshitish) komponentlari, yo'llar, klinik korrelyatsiya (vertigo, nistagmus, sensorinöral eshitish yo'qolishi)."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=trigeminal+and+vestibulocochlear+nerve"
+          },
+          {
+            "id": "neuro-16",
+            "name": {
+              "en": "IX, X, XI pairs of cranial nerves",
+              "ru": "IX, X, XI пары черепных нервов",
+              "uz": "IX, X, XI juft bosh miya nervlari"
+            },
+            "description": {
+              "en": "Glossopharyngeal nerve (IX): sensory (pharynx, tonsils, posterior 1/3 of tongue, carotid body/sinus), motor (stylopharyngeus), parasympathetic (parotid gland). Vagus nerve (X): parasympathetic to thoracic and abdominal viscera, motor to pharynx, larynx (recurrent laryngeal nerve). Accessory nerve (XI): cranial root (joins vagus), spinal root (sternocleidomastoid, trapezius). Clinical: vagus palsy (hoarseness, dysphagia), accessory palsy (shoulder droop, weak head turning).",
+              "ru": "Языкоглоточный нерв (IX): чувствительный (глотка, миндалины, задняя треть языка, каротидное тельце/синус), двигательный (шилоглоточная мышца), парасимпатический (околоушная железа). Блуждающий нерв (X): парасимпатический к грудным и брюшным внутренностям, двигательный к глотке, гортани. Добавочный нерв (XI): черепной корешок, спинномозговой корешок (грудино-ключично-сосцевидная, трапециевидная мышцы). Клиника: паралич блуждающего нерва, паралич добавочного нерва.",
+              "uz": "Til-halqum nervi (IX): sensor (halqum, bodomsimon bezlar, tilning orqa 1/3 qismi, karotid tana/sinus), motor (stilofaringeus), parasimpatik (parotid bezi). Aylanib yuruvchi nerv (X): ko'krak va qorin a'zolariga parasimpatik, halqum, hiqildoqqa motor. Qo'shimcha nerv (XI): bosh miya ildizi, orqa miya ildizi. Klinik: vagus falaji, aksessuar falaj."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=glossopharyngeal+vagus+accessory+nerves"
+          },
+          {
+            "id": "neuro-17",
+            "name": {
+              "en": "X pair of vagus nerves. Branches of the cervical, thoracic, and abdominal divisions. Structure and age-related characteristics",
+              "ru": "X пара блуждающих нервов. Ветви шейного, грудного и брюшного отделов. Структура и возрастные особенности",
+              "uz": "X juft aylanib yuruvchi nervlar. Bo'yin, ko'krak va qorin bo'limlarining shoxlari. Tuzilishi va yoshga oid xususiyatlari"
+            },
+            "description": {
+              "en": "Vagus nerve (X) detailed: cervical branches (pharyngeal, superior laryngeal, recurrent laryngeal), thoracic branches (cardiac, pulmonary, esophageal), abdominal branches (gastric, hepatic, celiac). Age-related changes in vagal tone (heart rate variability, gastrointestinal motility, cough reflex). Clinical: vagal nerve stimulation for epilepsy and depression.",
+              "ru": "Блуждающий нерв (X) детально: шейные ветви (глоточная, верхняя гортанная, возвратный гортанный), грудные ветви (сердечные, легочные, пищеводные), брюшные ветви (желудочные, печеночные, чревные). Возрастные изменения вагусного тонуса. Клиника: стимуляция блуждающего нерва при эпилепсии и депрессии.",
+              "uz": "Aylanib yuruvchi nerv (X) batafsil: bo'yin shoxlari (halqum, yuqori hiqildoq, qaytuvchi hiqildoq), ko'krak shoxlari (yurak, o'pka, qizilo'ngach), qorin shoxlari (me'da, jigar, qorin). Vagal tonusning yoshga oid o'zgarishlari. Klinik: vagal nerv stimulyatsiyasi epilepsiya va depressiyada."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=vagus+nerve+branches"
+          },
+          {
+            "id": "neuro-18",
+            "name": {
+              "en": "Functional anatomy of the peripheral nervous system. Formation of the spinal plexus. Posterior and anterior branches. Thoracic nerves. Cervical plexus",
+              "ru": "Функциональная анатомия периферической нервной системы. Формирование спинномозгового сплетения. Задние и передние ветви. Грудные нервы. Шейное сплетение",
+              "uz": "Periferik asab tizimining funksional anatomiyasi. Orqa miya chigalining shakllanishi. Orqa va oldingi shoxlar. Ko'krak nervlari. Bo'yin chigali"
+            },
+            "description": {
+              "en": "Spinal nerves: dorsal rami (posterior trunk muscles, skin), ventral rami (anterior trunk and limbs). Plexus formation. Cervical plexus (C1-C4): phrenic nerve (C3-C5), ansa cervicalis, lesser occipital, great auricular, transverse cervical, supraclavicular nerves. Thoracic nerves: intercostal nerves (T1-T11), subcostal nerve (T12), dermatome map and clinical correlation (shingles). Age-related peripheral nerve changes.",
+              "ru": "Спинномозговые нервы: задние ветви, передние ветви. Формирование сплетений. Шейное сплетение (C1-C4): диафрагмальный нерв, шейная петля, малый затылочный, большой ушной, поперечный шеи, надключичные нервы. Грудные нервы: межреберные нервы, подреберный нерв, дерматомы. Возрастные изменения периферических нервов.",
+              "uz": "Orqa miya nervlari: orqa shoxlar, oldingi shoxlar. Chigal shakllanishi. Bo'yin chigali (C1-C4): frenik nerv, ansa servikalis. Ko'krak nervlari: interkostal nervlar, subkostal nerv. Periferik nervlarning yoshga oid o'zgarishlari."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=cervical+plexus"
+          },
+          {
+            "id": "neuro-19",
+            "name": {
+              "en": "Formation of the brachial plexus and its short branches. Long branches of the brachial plexus. Innervation of the skin of the arm",
+              "ru": "Формирование плечевого сплетения и его короткие ветви. Длинные ветви плечевого сплетения. Иннервация кожи руки",
+              "uz": "Yelka chigalining shakllanishi va uning qisqa shoxlari. Yelka chigalining uzun shoxlari. Qo'l terisining innervatsiyasi"
+            },
+            "description": {
+              "en": "Brachial plexus (C5-T1): roots, trunks (upper, middle, lower), divisions (anterior, posterior), cords (lateral, posterior, medial), terminal branches. Short branches: dorsal scapular, long thoracic, suprascapular, subclavian, thoracodorsal. Long branches: musculocutaneous, axillary, radial, median, ulnar. Cutaneous innervation of the arm (dermatomes and peripheral nerve territories). Clinical: Erb's palsy, Klumpke's palsy, Saturday night palsy.",
+              "ru": "Плечевое сплетение (C5-T1): корешки, стволы, деления, пучки, конечные ветви. Короткие ветви: дорсальный лопаточный, длинный грудной, надлопаточный, грудоспинной. Длинные ветви: мышечно-кожный, подмышечный, лучевой, срединный, локтевой. Кожная иннервация руки. Клиника: паралич Эрба, паралич Клюмпке, субботний ночной паралич.",
+              "uz": "Yelka chigali (C5-T1): ildizlar, magistrallar, bo'linmalar, kordlar, terminal tarmoqlar. Qisqa shoxlar. Uzun shoxlar: muskuloskutan, aksillar, radial, median, ulnar. Qo'l terisining innervatsiyasi. Klinik: Erb falaji, Klumpke falaji."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=brachial+plexus"
+          },
+          {
+            "id": "neuro-20",
+            "name": {
+              "en": "Lumbar plexus. Formation of the sacral plexus and its branches. Innervation of the skin of the lower limb",
+              "ru": "Поясничное сплетение. Формирование крестцового сплетения и его ветви. Иннервация кожи нижней конечности",
+              "uz": "Bel chigali. Son chigalining shakllanishi va uning shoxlari. Pastki oyoq terisining innervatsiyasi"
+            },
+            "description": {
+              "en": "Lumbar plexus (L1-L4): iliohypogastric, ilioinguinal, genitofemoral, lateral femoral cutaneous, femoral, obturator nerves. Sacral plexus (L4-S4): sciatic nerve (tibial and common peroneal), superior gluteal, inferior gluteal, posterior femoral cutaneous, pudendal nerves. Cutaneous innervation of the lower limb. Clinical correlations: femoral neuropathy, sciatica, meralgia paresthetica.",
+              "ru": "Поясничное сплетение (L1-L4): подвздошно-подчревный, подвздошно-паховый, бедренно-половой, латеральный кожный бедра, бедренный, запирательный нервы. Крестцовое сплетение (L4-S4): седалищный нерв, верхний и нижний ягодичные, задний кожный бедра, половой нервы. Кожная иннервация нижней конечности. Клинические корреляции: бедренная невропатия, ишиас, парестетическая мералгия.",
+              "uz": "Bel chigali (L1-L4): iliohipogastral, ilioinguinal, genitofemoral, lateral femoral kutan, femoral, obturator nervlar. Son chigali (L4-S4): siyatik nerv, yuqori va pastki gluteal nervlar. Pastki a'zo terisining innervatsiyasi. Klinik korrelyatsiyalar."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=lumbar+and+sacral+plexus"
+          },
+          {
+            "id": "neuro-21",
+            "name": {
+              "en": "Sympathetic and parasympathetic divisions of the autonomic nervous system",
+              "ru": "Симпатический и парасимпатический отделы вегетативной нервной системы",
+              "uz": "Avtonom asab tizimining simpatik va parasimpatik bo'limlari"
+            },
+            "description": {
+              "en": "Autonomic nervous system: sympathetic (thoracolumbar outflow T1-L2, fight-or-flight), parasympathetic (craniosacral outflow CN III, VII, IX, X, S2-S4, rest-and-digest). Preganglionic and postganglionic neurons, neurotransmitters (acetylcholine, norepinephrine). Autonomic plexuses (cardiac, pulmonary, celiac, hypogastric). Enteric nervous system (gut brain). Age-related changes in autonomic function (orthostatic hypotension, constipation, voiding dysfunction).",
+              "ru": "Вегетативная нервная система: симпатическая (тораколюмбальный выход), парасимпатическая (краниосакральный выход). Преганглионарные и постганглионарные нейроны, нейротрансмиттеры. Вегетативные сплетения. Энтеральная нервная система. Возрастные изменения вегетативной функции.",
+              "uz": "Avtonom asab tizimi: simpatik, parasimpatik. Preganglionar va postganglionar neyronlar, neyrotransmitterlar. Avtonom pleksuslar. Enterik asab tizimi. Avtonom funktsiyaning yoshga oid o'zgarishlari."
+            },
+            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=autonomic+nervous+system"
+          },
+          {
+            "id": "neuro-22",
+            "name": {
+              "en": "Organ of vision. Structure of the eyeball and its age-related changes. Accessory apparatus of the eye. Visual pathways. Cranial nerve II (Optic nerve)",
+              "ru": "Орган зрения. Структура глазного яблока и его возрастные изменения. Вспомогательный аппарат глаза. Зрительные пути. II пара черепных нервов (Зрительный нерв)",
+              "uz": "Ko'rish organi. Ko'z olmasining tuzilishi va uning yoshga oid o'zgarishlari. Ko'zning yordamchi apparati. Ko'rish yo'llari. II juft bosh miya nervi (Ko'rish nervi)"
+            },
+            "description": {
+              "en": "Eyeball: fibrous layer (cornea, sclera), vascular layer (choroid, ciliary body, iris), neural layer (retina - rods, cones, macula, fovea, optic disc). Lens, vitreous humor, aqueous humor. Accessory structures: eyelids, conjunctiva, lacrimal apparatus, extraocular muscles. Visual pathway: optic nerve, optic chiasm, optic tract, lateral geniculate nucleus, optic radiation, visual cortex. Age-related changes (presbyopia, cataracts, macular degeneration, glaucoma).",
+              "ru": "Глазное яблоко: фиброзный слой, сосудистый слой, сетчатка. Хрусталик, стекловидное тело, водянистая влага. Вспомогательные структуры. Зрительный путь: зрительный нерв, хиазма, тракт, латеральное коленчатое тело, лучистость, кора. Возрастные изменения (пресбиопия, катаракта, макулярная дегенерация, глаукома).",
+              "uz": "Ko'z olmasi: tolali qavat, tomirli qavat, retinal qavat. Linza, shishasimon tanacha, suvli namlik. Yordamchi tuzilmalar. Ko'rish yo'llari: ko'rish nervi, xiazma, trakt, lateral genikulyar yadro, optik nurlanish, ko'rish po'stlog'i. Yoshga oid o'zgarishlar."
+            },
+            "image": "https://images.unsplash.com/photo-1579154204601-01588f351e67?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=eye+anatomy+visual+pathway"
+          },
+          {
+            "id": "neuro-23",
+            "name": {
+              "en": "Organ of hearing. Functional and age-related anatomy of the external and middle ear. Inner ear. Cranial nerve VIII (Vestibulocochlear nerve). Auditory and vestibular pathways",
+              "ru": "Орган слуха. Функциональная и возрастная анатомия наружного и среднего уха. Внутреннее ухо. VIII пара черепных нервов (Преддверно-улитковый нерв). Слуховые и вестибулярные пути",
+              "uz": "Eshitish organi. Tashqi va o'rta quloqning funksional va yosh anatomiyasi. Ichki quloq. VIII juft bosh miya nervi (Vestibulokoxlear nerv). Eshitish va vestibulyar yo'llar"
+            },
+            "description": {
+              "en": "External ear: auricle, external auditory meatus. Middle ear: tympanic membrane, ossicles (malleus, incus, stapes), Eustachian tube. Inner ear: bony labyrinth (cochlea, vestibule, semicircular canals), membranous labyrinth (organ of Corti, utricle, saccule, ampulla). Vestibulocochlear nerve: cochlear (hearing) and vestibular (balance) branches. Auditory pathway, vestibular pathway. Age-related hearing loss (presbycusis), balance disorders, otosclerosis, Meniere's disease.",
+              "ru": "Наружное ухо, среднее ухо (слуховые косточки), внутреннее ухо (улитка, вестибулярный аппарат). Преддверно-улитковый нерв (VIII). Слуховой и вестибулярный пути. Возрастная потеря слуха (пресбиакузис), нарушения равновесия, отосклероз, болезнь Меньера.",
+              "uz": "Tashqi quloq, o'rta quloq (eshitish suyakchalari), ichki quloq (koxlea, vestibulyar apparat). Vestibulokoxlear nerv (VIII). Eshitish va vestibulyar yo'llar. Yoshga oid eshitish yo'qolishi (presbikuzis), muvozanat buzilishlari, otoskleroz, Menyer kasalligi."
+            },
+            "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=ear+anatomy+auditory+pathway"
+          },
+          {
+            "id": "neuro-24",
+            "name": {
+              "en": "Skin and its appendages: hair, nails, and mammary gland. Auditory and olfactory sensory systems. Cranial nerve I (Olfactory nerve)",
+              "ru": "Кожа и ее придатки: волосы, ногти и молочная железа. Слуховая и обонятельная сенсорные системы. I пара черепных нервов (Обонятельный нерв)",
+              "uz": "Teri va uning qo'shimchalari: soch, tirnoq va sut bezi. Eshitish va hid bilish sensor tizimlari. I juft bosh miya nervi (Hid bilish nervi)"
+            },
+            "description": {
+              "en": "Skin layers (epidermis, dermis, hypodermis), appendages (hair follicles, sebaceous glands, sweat glands, nails, mammary glands). Olfactory system: olfactory epithelium, olfactory nerve (I), olfactory bulb, olfactory tract, olfactory cortex. Age-related changes in skin (wrinkling, thinning), hair graying, olfactory decline (hyposmia, anosmia), and hearing loss. Clinical: Parkinson's disease and olfactory dysfunction.",
+              "ru": "Слои кожи, придатки (волосяные фолликулы, сальные железы, потовые железы, ногти, молочная железа). Обонятельная система: обонятельный эпителий, обонятельный нерв (I), обонятельная луковица, обонятельный тракт, обонятельная кора. Возрастные изменения кожи, волос, обоняния. Клиника: болезнь Паркинсона и обонятельная дисфункция.",
+              "uz": "Teri qatlamlari, qo'shimchalar (soch follikulalari, yog' bezlari, ter bezlari, tirnoqlar, sut bezlari). Hid bilish tizimi: hid bilish epiteliysi, hid bilish nervi (I), hid bilish so'rg'ichi, hid bilish yo'llari. Teri, soch, hid bilishning yoshga oid o'zgarishlari. Klinik: Parkinson kasalligi va hid bilish disfunktsiyasi."
+            },
+            "image": "https://images.unsplash.com/photo-1513267048330-720ad4dfc72b?w=800&auto=format",
+            "youtube": "https://www.youtube.com/results?search_query=olfactory+nerve+anatomy"
+          }
+        ]
+      }
+    ]
   }
 }

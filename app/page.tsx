@@ -69,7 +69,7 @@ const translations = {
     gradeInfo: "Select grade",
     developersTitle: "Developers",
     developersList: "CAMU students",
-    secondGradeInfo: "Coming soon",
+    secondGradeInfo: "2nd Year Course",
     returnHome: "Home",
     teacherOnly: "Teacher only",
     lesson: "Lesson",
@@ -102,7 +102,7 @@ const translations = {
     gradeInfo: "Выберите курс",
     developersTitle: "Разработчики",
     developersList: "Студенты CAMУ",
-    secondGradeInfo: "Скоро",
+    secondGradeInfo: "Курс 2",
     returnHome: "Главная",
     teacherOnly: "Только для преподавателя",
     lesson: "Урок",
@@ -135,7 +135,7 @@ const translations = {
     gradeInfo: "Kursni tanlang",
     developersTitle: "Dasturchilar",
     developersList: "CAMU talabalari",
-    secondGradeInfo: "Tez orada",
+    secondGradeInfo: "2-kurs",
     returnHome: "Bosh sahifa",
     teacherOnly: "Faqat o'qituvchi uchun",
     lesson: "Dars",
@@ -409,20 +409,29 @@ function TopicDetail({
                           <div key={`${section.heading[language]}-${index}`} className="rounded-2xl border border-[#2A2420]/8 bg-[#F4EEE2] p-6">
                             <PlateNumber n={index + 1} />
                             <h3 className="mt-2 text-xl font-semibold font-serif text-[#2A2420]">{section.heading[language]}</h3>
-                            <div className="mt-4 space-y-4 text-[#2A2420]/75 leading-8">
-                              {body.split(/\n{2,}/).map((paragraph, paragraphIndex) =>
-                                paragraph.trim() ? (
-                                  <p key={`${section.heading[language]}-p-${paragraphIndex}`}>{paragraph.trim()}</p>
-                                ) : null
+                            
+                            {/* ИЗМЕНЕНИЕ ЗДЕСЬ: ТЕКСТ + КАРТИНКА РЯДОМ */}
+                            <div className="mt-4 flex flex-col gap-6 md:flex-row">
+                              {/* ТЕКСТ — СЛЕВА */}
+                              <div className="flex-1 space-y-4 text-[#2A2420]/75 leading-8">
+                                {body.split(/\n{2,}/).map((paragraph, paragraphIndex) =>
+                                  paragraph.trim() ? (
+                                    <p key={`${section.heading[language]}-p-${paragraphIndex}`}>{paragraph.trim()}</p>
+                                  ) : null
+                                )}
+                              </div>
+                              
+                              {/* КАРТИНКА — СПРАВА (если есть) */}
+                              {validImageUrl(section.image) && (
+                                <div className="flex-1 max-w-[280px]">
+                                  <img
+                                    src={section.image}
+                                    alt={section.heading[language]}
+                                    className="sticky top-4 w-full rounded-2xl border border-[#2A2420]/8 object-cover shadow-md"
+                                  />
+                                </div>
                               )}
                             </div>
-                            {validImageUrl(section.image) ? (
-                              <img
-                                src={section.image}
-                                alt={section.heading[language]}
-                                className="mt-6 h-[220px] w-full rounded-2xl border border-[#2A2420]/8 object-cover"
-                              />
-                            ) : null}
                           </div>
                         );
                       })}
@@ -532,7 +541,405 @@ export default function Home() {
     setStatusMessage(tx.accessDenied);
   };
 
-  // ── LANGUAGE PAGE ──────────────────────────────────────────────────────────
+  // Define 2nd grade topics
+  const secondGradeTopics: Topic[] = [
+    {
+      id: "topic_2_1",
+      name: {
+        en: "Functional anatomy of the central nervous system. Spinal cord and its age-related characteristics",
+        ru: "Функциональная анатомия центральной нервной системы. Спинной мозг и его возрастные особенности",
+        uz: "Markaziy asab tizimining funksional anatomiyasi. Orqa miya va uning yoshga oid xususiyatlari"
+      },
+      description: {
+        en: "Study of CNS functional anatomy, spinal cord structure, and age-related changes",
+        ru: "Изучение функциональной анатомии ЦНС, структуры спинного мозга и возрастных изменений",
+        uz: "MATning funksional anatomiyasi, orqa miya tuzilishi va yoshga oid o'zgarishlarni o'rganish"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_2",
+      name: {
+        en: "General information about the brain. The base of the brain. Exit sites of the 12 pairs of cranial nerves",
+        ru: "Общая информация о головном мозге. Основание мозга. Места выхода 12 пар черепных нервов",
+        uz: "Miya haqida umumiy ma'lumot. Miyaning asosi. 12 juft bosh miya nervlarining chiqish joylari"
+      },
+      description: {
+        en: "Brain anatomy overview, base structure, and cranial nerve exit points",
+        ru: "Обзор анатомии мозга, структура основания и точки выхода черепных нервов",
+        uz: "Miya anatomiyasi, asos tuzilishi va bosh miya nervlarining chiqish nuqtalari"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_3",
+      name: {
+        en: "The medulla oblongata and pons. Their structure and age-related characteristics",
+        ru: "Продолговатый мозг и мост. Их структура и возрастные особенности",
+        uz: "Uzunchoq miya va ko'prik. Ularning tuzilishi va yoshga oid xususiyatlari"
+      },
+      description: {
+        en: "Structure and function of medulla oblongata and pons with age considerations",
+        ru: "Структура и функции продолговатого мозга и моста с учетом возрастных особенностей",
+        uz: "Uzunchoq miya va ko'prikning tuzilishi va funktsiyalari yosh xususiyatlari bilan"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_4",
+      name: {
+        en: "Cerebellum structure and age-related features",
+        ru: "Структура мозжечка и возрастные особенности",
+        uz: "Miyacha tuzilishi va yoshga oid xususiyatlari"
+      },
+      description: {
+        en: "Cerebellar anatomy, function, and developmental changes with age",
+        ru: "Анатомия мозжечка, функции и возрастные изменения",
+        uz: "Miyacha anatomiyasi, funktsiyasi va yoshga bog'liq o'zgarishlar"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_5",
+      name: {
+        en: "IV ventricle, rhomboid fossa. Location of the cranial nerve nuclei in the rhomboid fossa",
+        ru: "IV желудочек, ромбовидная ямка. Расположение ядер черепных нервов в ромбовидной ямке",
+        uz: "IV qorincha, rombsimon chuqurcha. Bosh miya nerv yadrolarining rombsimon chuqurchada joylashishi"
+      },
+      description: {
+        en: "Fourth ventricle and rhomboid fossa anatomy with cranial nerve nuclei locations",
+        ru: "Анатомия четвертого желудочка и ромбовидной ямки с расположением ядер черепных нервов",
+        uz: "To'rtinchi qorincha va rombsimon chuqurcha anatomiyasi bosh miya nerv yadrolari joylashuvi bilan"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_6",
+      name: {
+        en: "Structure of the midbrain and age-related characteristics",
+        ru: "Строение среднего мозга и возрастные особенности",
+        uz: "O'rta miyaning tuzilishi va yoshga oid xususiyatlari"
+      },
+      description: {
+        en: "Midbrain anatomy, pathways, and age-related changes",
+        ru: "Анатомия среднего мозга, пути и возрастные изменения",
+        uz: "O'rta miya anatomiyasi, yo'llari va yoshga oid o'zgarishlar"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_7",
+      name: {
+        en: "The structure of the diencephalon. The thalami. The hypothalamus, the third ventricle. Age-related features",
+        ru: "Строение промежуточного мозга. Таламусы. Гипоталамус, третий желудочек. Возрастные особенности",
+        uz: "Oraliq miyaning tuzilishi. Talamuslar. Gipotalamus, uchinchi qorincha. Yoshga oid xususiyatlar"
+      },
+      description: {
+        en: "Diencephalon, thalamus, hypothalamus, and third ventricle anatomy with age features",
+        ru: "Анатомия промежуточного мозга, таламуса, гипоталамуса и третьего желудочка с возрастными особенностями",
+        uz: "Oraliq miya, talamus, gipotalamus va uchinchi qorincha anatomiyasi yosh xususiyatlari bilan"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_8",
+      name: {
+        en: "The telencephalon and its age-related characteristics. White matter of the hemispheres",
+        ru: "Конечный мозг и его возрастные особенности. Белое вещество полушарий",
+        uz: "So'nggi miya va uning yoshga oid xususiyatlari. Yarimsharlarning oq moddasi"
+      },
+      description: {
+        en: "Telencephalon structure, cerebral hemispheres, and white matter with age considerations",
+        ru: "Структура конечного мозга, полушарий и белого вещества с учетом возрастных особенностей",
+        uz: "So'nggi miya tuzilishi, miya yarimsharlari va oq modda yosh xususiyatlari bilan"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_9",
+      name: {
+        en: "Basal ganglia. Lateral ventricles",
+        ru: "Базальные ганглии. Боковые желудочки",
+        uz: "Bazal gangliyalar. Yon qorinchalar"
+      },
+      description: {
+        en: "Basal ganglia structure and lateral ventricles anatomy",
+        ru: "Структура базальных ганглиев и анатомия боковых желудочков",
+        uz: "Bazal gangliyalar tuzilishi va yon qorinchalar anatomiyasi"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_10",
+      name: {
+        en: "The cerebral cortex, its relief. Sulci and convolutions. The location of centers in the cortex. The membranes of the brain",
+        ru: "Кора головного мозга, ее рельеф. Борозды и извилины. Расположение центров в коре. Оболочки мозга",
+        uz: "Miya po'stlog'i, uning relyefi. Egat va qaytarmalar. Markazlarning po'stlogda joylashishi. Miya pardalari"
+      },
+      description: {
+        en: "Cerebral cortex structure, sulci, gyri, cortical centers, and meninges",
+        ru: "Структура коры головного мозга, борозды, извилины, корковые центры и мозговые оболочки",
+        uz: "Miya po'stlog'i tuzilishi, egatlar, qaytarmalar, po'stlog markazlari va miya pardalari"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_11",
+      name: {
+        en: "Simple reflex arc. Sensory pathways",
+        ru: "Простая рефлекторная дуга. Сенсорные пути",
+        uz: "Oddiy refleks yoyi. Sezuvchi yo'llar"
+      },
+      description: {
+        en: "Reflex arc components and sensory neural pathways",
+        ru: "Компоненты рефлекторной дуги и сенсорные нервные пути",
+        uz: "Refleks yoyi komponentlari va sezuvchi nerv yo'llari"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_12",
+      name: {
+        en: "Motor pathways",
+        ru: "Двигательные пути",
+        uz: "Harakat yo'llari"
+      },
+      description: {
+        en: "Motor neural pathways and conduction systems",
+        ru: "Двигательные нервные пути и проводящие системы",
+        uz: "Harakat nerv yo'llari va o'tkazuvchanlik tizimlari"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_13",
+      name: {
+        en: "Formation of cerebral nerves. I, II, III pairs of cerebral nerves",
+        ru: "Формирование черепных нервов. I, II, III пары черепных нервов",
+        uz: "Bosh miya nervlarining shakllanishi. I, II, III juft bosh miya nervlari"
+      },
+      description: {
+        en: "Development and anatomy of cranial nerves I (Olfactory), II (Optic), III (Oculomotor)",
+        ru: "Развитие и анатомия черепных нервов I (обонятельный), II (зрительный), III (глазодвигательный)",
+        uz: "Bosh miya nervlari I (hid bilish), II (ko'rish), III (ko'z harakati) juftlarining rivojlanishi va anatomiyasi"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_14",
+      name: {
+        en: "Formation of cerebral nerves. IV, VI, XII pairs of cerebral nerves",
+        ru: "Формирование черепных нервов. IV, VI, XII пары черепных нервов",
+        uz: "Bosh miya nervlarining shakllanishi. IV, VI, XII juft bosh miya nervlari"
+      },
+      description: {
+        en: "Development and anatomy of cranial nerves IV (Trochlear), VI (Abducens), XII (Hypoglossal)",
+        ru: "Развитие и анатомия черепных нервов IV (блоковый), VI (отводящий), XII (подъязычный)",
+        uz: "Bosh miya nervlari IV (bloksimon), VI (chetlatuvchi), XII (til osti) juftlarining rivojlanishi va anatomiyasi"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_15",
+      name: {
+        en: "Trigeminal autonomic nerve. Trigeminal ganglia. VIII pair of cerebral nerves",
+        ru: "Тройничный вегетативный нерв. Тройничный ганглий. VIII пара черепных нервов",
+        uz: "Uch shoxli avtonom nerv. Uch shoxli gangliya. VIII juft bosh miya nervi"
+      },
+      description: {
+        en: "Trigeminal nerve (V), trigeminal ganglion, and vestibulocochlear nerve (VIII)",
+        ru: "Тройничный нерв (V), тройничный ганглий и преддверно-улитковый нерв (VIII)",
+        uz: "Uch shoxli nerv (V), uch shoxli gangliya va vestibulokoxlear nerv (VIII)"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_16",
+      name: {
+        en: "IX, X, XI pairs of cranial nerves",
+        ru: "IX, X, XI пары черепных нервов",
+        uz: "IX, X, XI juft bosh miya nervlari"
+      },
+      description: {
+        en: "Glossopharyngeal (IX), Vagus (X), and Accessory (XI) nerves anatomy and function",
+        ru: "Анатомия и функции языкоглоточного (IX), блуждающего (X) и добавочного (XI) нервов",
+        uz: "Til-halqum (IX), aylanib yuruvchi (X) va qo'shimcha (XI) nervlarining anatomiyasi va funktsiyasi"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_17",
+      name: {
+        en: "X pair of vagus nerves. Branches of the cervical, thoracic, and abdominal divisions. Structure and age-related characteristics",
+        ru: "X пара блуждающих нервов. Ветви шейного, грудного и брюшного отделов. Структура и возрастные особенности",
+        uz: "X juft aylanib yuruvchi nervlar. Bo'yin, ko'krak va qorin bo'limlarining shoxlari. Tuzilishi va yoshga oid xususiyatlari"
+      },
+      description: {
+        en: "Vagus nerve (X) branches in cervical, thoracic, and abdominal regions with age characteristics",
+        ru: "Ветви блуждающего нерва (X) в шейной, грудной и брюшной областях с возрастными особенностями",
+        uz: "Aylanib yuruvchi nerv (X) shoxlarining bo'yin, ko'krak va qorin sohalarida joylashishi va yosh xususiyatlari"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_18",
+      name: {
+        en: "Functional anatomy of the peripheral nervous system. Formation of the spinal plexus. Posterior and anterior branches. Thoracic nerves. Cervical plexus",
+        ru: "Функциональная анатомия периферической нервной системы. Формирование спинномозгового сплетения. Задние и передние ветви. Грудные нервы. Шейное сплетение",
+        uz: "Periferik asab tizimining funksional anatomiyasi. Orqa miya chigali. Orqa va oldingi shoxlar. Ko'krak nervlari. Bo'yin chigali"
+      },
+      description: {
+        en: "PNS anatomy, spinal plexus formation, nerve branches, and cervical plexus",
+        ru: "Анатомия ПНС, формирование спинномозгового сплетения, ветви нервов и шейное сплетение",
+        uz: "PAS anatomiyasi, orqa miya chigali, nerv shoxlari va bo'yin chigali"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_19",
+      name: {
+        en: "Formation of the brachial plexus and its short branches. Long branches of the brachial plexus. Innervation of the skin of the arm",
+        ru: "Формирование плечевого сплетения и его короткие ветви. Длинные ветви плечевого сплетения. Иннервация кожи руки",
+        uz: "Yelka chigalining shakllanishi va uning qisqa shoxlari. Yelka chigalining uzun shoxlari. Qo'l terisining innervatsiyasi"
+      },
+      description: {
+        en: "Brachial plexus formation, branches, and arm skin innervation",
+        ru: "Формирование плечевого сплетения, ветви и иннервация кожи руки",
+        uz: "Yelka chigali, uning shoxlari va qo'l terisining innervatsiyasi"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_20",
+      name: {
+        en: "Lumbar plexus. Formation of the sacral plexus and its branches. Innervation of the skin of the lower limb",
+        ru: "Поясничное сплетение. Формирование крестцового сплетения и его ветви. Иннервация кожи нижней конечности",
+        uz: "Bel chigali. Son chigalining shakllanishi va uning shoxlari. Pastki oyoq terisining innervatsiyasi"
+      },
+      description: {
+        en: "Lumbar and sacral plexuses formation, branches, and lower limb skin innervation",
+        ru: "Формирование поясничного и крестцового сплетений, ветви и иннервация кожи нижней конечности",
+        uz: "Bel va son chigallarining shakllanishi, shoxlari va pastki oyoq terisining innervatsiyasi"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_21",
+      name: {
+        en: "Sympathetic and parasympathetic divisions of the autonomic nervous system",
+        ru: "Симпатический и парасимпатический отделы вегетативной нервной системы",
+        uz: "Avtonom asab tizimining simpatik va parasimpatik bo'limlari"
+      },
+      description: {
+        en: "ANS sympathetic and parasympathetic divisions anatomy and function",
+        ru: "Анатомия и функции симпатического и парасимпатического отделов ВНС",
+        uz: "AAT simpatik va parasimpatik bo'limlarining anatomiyasi va funktsiyasi"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_22",
+      name: {
+        en: "Organ of vision. Structure of the eyeball and its age-related changes. Accessory apparatus of the eye. Visual pathways. Cranial nerve II (Optic nerve)",
+        ru: "Орган зрения. Структура глазного яблока и его возрастные изменения. Вспомогательный аппарат глаза. Зрительные пути. II пара черепных нервов (Зрительный нерв)",
+        uz: "Ko'rish organi. Ko'z olmasining tuzilishi va uning yoshga oid o'zgarishlari. Ko'zning yordamchi apparati. Ko'rish yo'llari. II juft bosh miya nervi (Ko'rish nervi)"
+      },
+      description: {
+        en: "Eye anatomy, eyeball structure, visual pathways, and optic nerve (II)",
+        ru: "Анатомия глаза, структура глазного яблока, зрительные пути и зрительный нерв (II)",
+        uz: "Ko'z anatomiyasi, ko'z olmasi tuzilishi, ko'rish yo'llari va ko'rish nervi (II)"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_23",
+      name: {
+        en: "Organ of hearing. Functional and age-related anatomy of the external and middle ear. Inner ear. Cranial nerve VIII (Vestibulocochlear nerve). Auditory and vestibular pathways",
+        ru: "Орган слуха. Функциональная и возрастная анатомия наружного и среднего уха. Внутреннее ухо. VIII пара черепных нервов (Преддверно-улитковый нерв). Слуховые и вестибулярные пути",
+        uz: "Eshitish organi. Tashqi va o'rta quloqning funksional va yosh anatomiyasi. Ichki quloq. VIII juft bosh miya nervi (Vestibulokoxlear nerv). Eshitish va vestibulyar yo'llar"
+      },
+      description: {
+        en: "Ear anatomy, external/middle/inner ear, vestibulocochlear nerve (VIII), auditory and vestibular pathways",
+        ru: "Анатомия уха, наружное/среднее/внутреннее ухо, преддверно-улитковый нерв (VIII), слуховые и вестибулярные пути",
+        uz: "Quloq anatomiyasi, tashqi/o'rta/ichki quloq, vestibulokoxlear nerv (VIII), eshitish va vestibulyar yo'llar"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    },
+    {
+      id: "topic_2_24",
+      name: {
+        en: "Skin and its appendages: hair, nails, and mammary gland. Auditory and olfactory sensory systems. Cranial nerve I (Olfactory nerve)",
+        ru: "Кожа и ее придатки: волосы, ногти и молочная железа. Слуховая и обонятельная сенсорные системы. I пара черепных нервов (Обонятельный нерв)",
+        uz: "Teri va uning qo'shimchalari: soch, tirnoq va sut bezi. Eshitish va hid bilish sensor tizimlari. I juft bosh miya nervi (Hid bilish nervi)"
+      },
+      description: {
+        en: "Skin, hair, nails, mammary gland anatomy, auditory/olfactory systems, and olfactory nerve (I)",
+        ru: "Анатомия кожи, волос, ногтей, молочной железы, слуховая/обонятельная системы и обонятельный нерв (I)",
+        uz: "Teri, soch, tirnoq, sut bezining anatomiyasi, eshitish/hid bilish tizimlari va hid bilish nervi (I)"
+      },
+      image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop",
+      youtube: "https://youtube.com/watch?v=example"
+    }
+  ];
+
+  // 2nd grade subject containing all 24 topics as a single subject
+  const secondGradeSubject: Subject = {
+    id: "subject_2_1",
+    name: {
+      en: "Neuroanatomy and Sensory Systems",
+      ru: "Нейроанатомия и сенсорные системы",
+      uz: "Neyroanatomiya va sensor tizimlar"
+    },
+    topics: secondGradeTopics
+  };
+
+  // Create 2nd grade with the subject
+  const secondGrade: Grade = {
+    id: 2,
+    title: {
+      en: "Second Year",
+      ru: "Второй курс",
+      uz: "Ikkinchi kurs"
+    },
+    description: {
+      en: "Advanced neuroanatomy, cranial nerves, and sensory systems - complete 24-topic course",
+      ru: "Продвинутая нейроанатомия, черепные нервы и сенсорные системы - полный курс из 24 тем",
+      uz: "Ilg'or neyroanatomiya, bosh miya nervlari va sensor tizimlar - 24 mavzudan iborat to'liq kurs"
+    },
+    status: {
+      en: "Active",
+      ru: "Доступен",
+      uz: "Faol"
+    },
+    subjects: [secondGradeSubject]
+  };
+
+  // Update grades to include 2nd grade
+  const updatedGrades = { ...grades, 2: secondGrade };
+
   if (page === "language") {
     return (
       <div className="min-h-screen bg-[#F4EEE2] text-[#2A2420]">
@@ -565,8 +972,9 @@ export default function Home() {
     );
   }
 
-  // ── MAIN PAGE ──────────────────────────────────────────────────────────────
+  // MAIN PAGE - Updated to use updatedGrades
   if (page === "main") {
+    const mainGradeList = Object.values(updatedGrades) as Grade[];
     return (
       <div className="min-h-screen bg-[#F4EEE2] px-6 py-10 text-[#2A2420]">
         <div className="mx-auto max-w-6xl">
@@ -578,11 +986,11 @@ export default function Home() {
             <div className="space-y-4">
               <Badge>CAMU</Badge>
               <h1 className="text-5xl font-black font-serif text-[#2A2420]">{tx.title}</h1>
-              <p className="max-w-3xl text-lg leading-8 text-[#2A2420]/65">{currentGrade.description[language]}</p>
+              <p className="max-w-3xl text-lg leading-8 text-[#2A2420]/65">Select your grade to begin your anatomy journey</p>
             </div>
           </div>
           <div className="mt-10 grid gap-6 lg:grid-cols-2">
-            {gradeList.map((grade) => (
+            {mainGradeList.map((grade) => (
               <GradeCard
                 key={grade.id}
                 grade={grade}
@@ -602,46 +1010,40 @@ export default function Home() {
     );
   }
 
-  // ── GRADE PAGE ─────────────────────────────────────────────────────────────
+  // GRADE PAGE - Updated to use updatedGrades
   if (page === "grade") {
+    const gradeData = updatedGrades[selectedGrade];
     return (
       <div className="min-h-screen bg-[#F4EEE2] px-6 py-10 text-[#2A2420]">
         <div className="mx-auto max-w-6xl">
           <div className="flex items-center justify-between gap-4">
             <Button variant="ghost" onClick={() => setPage("main")}>← {tx.back}</Button>
-            <Badge>{currentGrade.status[language]}</Badge>
+            <Badge>{gradeData.status[language]}</Badge>
           </div>
           <div className="mt-8 grid gap-8 lg:grid-cols-[1.7fr_0.9fr]">
             <Card className="p-8">
               <div className="flex flex-col gap-4 border-b border-[#2A2420]/8 pb-8">
-                <PlateNumber n={currentGrade.id} />
-                <h1 className="text-4xl font-black font-serif text-[#2A2420]">{currentGrade.title[language]}</h1>
-                <p className="max-w-3xl text-[#2A2420]/65 leading-8">{currentGrade.description[language]}</p>
+                <PlateNumber n={gradeData.id} />
+                <h1 className="text-4xl font-black font-serif text-[#2A2420]">{gradeData.title[language]}</h1>
+                <p className="max-w-3xl text-[#2A2420]/65 leading-8">{gradeData.description[language]}</p>
               </div>
-              {currentGrade.id === 1 ? (
-                <div className="mt-8 grid gap-5">
-                  {currentGrade.subjects.map((subject, index) => (
-                    <SubjectList
-                      key={subject.id}
-                      subject={subject}
-                      index={index}
-                      language={language}
-                      completedTopics={completedTopics}
-                      tx={tx}
-                      onSelectSubject={(subject) => {
-                        setSelectedSubject(subject);
-                        setSelectedTopic(null);
-                        setPage("subjects");
-                      }}
-                    />
-                  ))}
-                </div>
-              ) : (
-                <div className="mt-8 rounded-2xl border border-[#2A2420]/8 bg-[#F4EEE2] p-8">
-                  <h2 className="text-3xl font-semibold font-serif text-[#2A2420]">{currentGrade.title[language]}</h2>
-                  <p className="mt-4 text-[#2A2420]/65 leading-8">{tx.secondGradeInfo}</p>
-                </div>
-              )}
+              <div className="mt-8 grid gap-5">
+                {gradeData.subjects.map((subject, index) => (
+                  <SubjectList
+                    key={subject.id}
+                    subject={subject}
+                    index={index}
+                    language={language}
+                    completedTopics={completedTopics}
+                    tx={tx}
+                    onSelectSubject={(subject) => {
+                      setSelectedSubject(subject);
+                      setSelectedTopic(null);
+                      setPage("subjects");
+                    }}
+                  />
+                ))}
+              </div>
             </Card>
 
             <aside className="space-y-6">
@@ -675,7 +1077,7 @@ export default function Home() {
     );
   }
 
-  // ── SUBJECTS PAGE ──────────────────────────────────────────────────────────
+  // SUBJECTS PAGE
   if (page === "subjects" && selectedSubject) {
     return (
       <div className="min-h-screen bg-[#F4EEE2] px-6 py-10 text-[#2A2420]">
@@ -707,7 +1109,7 @@ export default function Home() {
     );
   }
 
-  // ── TOPIC PAGE ─────────────────────────────────────────────────────────────
+  // TOPIC PAGE
   if (page === "topic" && selectedTopic) {
     return (
       <TopicDetail
@@ -723,8 +1125,11 @@ export default function Home() {
     );
   }
 
-  // ── COMPLETED PAGE ─────────────────────────────────────────────────────────
+  // COMPLETED PAGE - Updated to use updatedGrades
   if (page === "completed") {
+    const allTopicsFromGrades = Object.values(updatedGrades).flatMap((grade) => 
+      grade.subjects.flatMap((subject) => subject.topics)
+    );
     return (
       <div className="min-h-screen bg-[#F4EEE2] px-6 py-10 text-[#2A2420]">
         <div className="mx-auto max-w-6xl">
@@ -733,14 +1138,14 @@ export default function Home() {
             <h1 className="text-4xl font-black font-serif text-[#2A2420]">{tx.completedTopics}</h1>
           </div>
           <div className="mt-8 grid gap-5">
-            {allTopics.filter((topic) => completedTopics[topic.id]).map((topic, index) => (
+            {allTopicsFromGrades.filter((topic) => completedTopics[topic.id]).map((topic, index) => (
               <Card key={topic.id} className="p-6">
                 <PlateNumber n={index + 1} />
                 <h2 className="mt-2 text-2xl font-semibold font-serif text-[#2A2420]">{topic.name[language]}</h2>
                 <p className="mt-3 text-[#2A2420]/60 leading-7">{topic.description[language]}</p>
               </Card>
             ))}
-            {allTopics.filter((topic) => completedTopics[topic.id]).length === 0 ? (
+            {allTopicsFromGrades.filter((topic) => completedTopics[topic.id]).length === 0 ? (
               <p className="text-[#2A2420]/55">{tx.notCompleted}</p>
             ) : null}
           </div>
@@ -749,7 +1154,7 @@ export default function Home() {
     );
   }
 
-  // ── DEVELOPERS PAGE ────────────────────────────────────────────────────────
+  // DEVELOPERS PAGE
   if (page === "developers") {
     return (
       <div className="min-h-screen bg-[#F4EEE2] px-6 py-10 text-[#2A2420]">
@@ -780,7 +1185,7 @@ export default function Home() {
     );
   }
 
-  // ── TEST PAGE ──────────────────────────────────────────────────────────────
+  // TEST PAGE
   if (page === "test") {
     return (
       <div className="min-h-screen bg-[#F4EEE2] px-6 py-10 text-[#2A2420]">
