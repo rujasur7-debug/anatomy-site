@@ -37,7 +37,7 @@
               "ru": "Введение в костную терминологию, строение позвонков и ось тела.",
               "uz": "Suyak terminologiyasi, umurtqa tiklanishi va tana o'qi bilan tanishish."
             },
-            "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://innerbody.imgix.net/cervical_vertebrae.png",
             "youtube": "https://www.youtube.com/results?search_query=vertebral+column+anatomy"
           },
           {
@@ -52,7 +52,7 @@
               "ru": "Изучение костей, образующих грудную клетку и плечевой пояс.",
               "uz": "Ko'krak qafasi va yelka kamarini tashkil etuvchi suyaklar."
             },
-            "image": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://www.kenhub.com/thumbor/CT3gn5DGCsZdUV2M423Kr6IIBsU=/fit-in/1400x0/filters:fill(FFFFFF,true):watermark(/images/watermark_5000_10percent.png,0,0,0):watermark(/images/logo_url.png,-10,-10,0):format(jpeg)/images/overview_image/3500/rOBtFYvFdQ7Fvra9KoODw_ribs-overview_lt.jpg",
             "youtube": "https://www.youtube.com/results?search_query=rib+sternum+clavicle+scapula+anatomy"
           },
           {
@@ -67,7 +67,7 @@
               "ru": "Обзор костей верхней конечности и их расположения.",
               "uz": "Ustki a'zo suyaklari va ularning joylashuvi haqida nazariy taqdimot."
             },
-            "image": "https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/0c/d1/b3/0cd1b3534752083bdd3aa56ed5ff2c16.jpg",
             "youtube": "https://www.youtube.com/results?search_query=upper+limb+bones+anatomy"
           },
           {
@@ -82,7 +82,7 @@
               "ru": "Изучение анатомии костей нижней конечности и таза.",
               "uz": "Pastki a'zo va pelvis suyaklari anatomiyasini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1508182318395-5ec39fbb6318?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/25/a7/8f/25a78fb8dc887a5cd7018348d077a718.jpg",
             "youtube": "https://www.youtube.com/results?search_query=pelvis+tibia+fibula+foot+anatomy"
           },
           {
@@ -97,7 +97,7 @@
               "ru": "Изучение важных костей черепа и их ориентиров.",
               "uz": "Kalla suyaklarining muhim qismlari va belgilari haqida o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1534854638093-bada1813ca07?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/aa/02/51/aa02513a0ba8915c52cd834dae447c4f.jpg",
             "youtube": "https://www.youtube.com/results?search_query=skull+frontal+parietal+occipital+anatomy"
           },
           {
@@ -112,7 +112,7 @@
               "ru": "Изучение костей, образующих центральное основание черепа.",
               "uz": "Kallaning markaziy asosini tashkil etuvchi suyaklarni o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1534854638093-bada1813ca07?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/7b/cf/fa/7bcffaae50492865cadc76981dbb9169.jpg",
             "youtube": "https://www.youtube.com/results?search_query=sphenoid+temporal+ethmoid+anatomy"
           },
           {
@@ -127,7 +127,7 @@
               "ru": "Понимание строения верхней и нижней челюсти.",
               "uz": "Yuquori va pastki jag' tuzilishini tushunish."
             },
-            "image": "https://images.unsplash.com/photo-1513267048330-720ad4dfc72b?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/originals/07/9b/c6/079bc6e6634c30d1164a97bd2c7d1cee.gif",
             "youtube": "https://www.youtube.com/results?search_query=maxilla+mandible+anatomy"
           },
           {
@@ -142,7 +142,7 @@
               "ru": "Обзор лицевых костей и их особенностей развития.",
               "uz": "Yuz suyaklari va ularning rivojlanish xususiyatlari haqida ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/a3/51/c5/a351c5ffb2de1d0cbe8b0ff7a0ec1290.jpg",
             "youtube": "https://www.youtube.com/results?search_query=facial+bones+anatomy"
           },
           {
@@ -157,7 +157,7 @@
               "ru": "Изучение основания черепа и прилегающих полостей.",
               "uz": "Kallaning asosini va atrofdagi bo'shliqlarni o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1515791968678-8ec5f5f0c5a2?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/23/c4/49/23c4494e8c01025c8cc8b124be1a6434.jpg",
             "youtube": "https://www.youtube.com/results?search_query=cranial+base+orbit+nasal+cavity+anatomy"
           }
         ]
@@ -182,7 +182,7 @@
               "ru": "Понимание структуры суставов, их классификации и поддержки позвоночника.",
               "uz": "Bo'g'imlar tuzilishi, tasnifi va umurtqa suyaklarini qo'llab-quvvatlashni tushunish."
             },
-            "image": "https://images.unsplash.com/photo-1549576490-b0b4831ef60a?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/3f/88/0a/3f880a0ad2bda66719e02c4a29a28252.jpg",
             "youtube": "https://www.youtube.com/results?search_query=joints+ligaments+anatomy"
           },
           {
@@ -197,7 +197,7 @@
               "ru": "Обзор суставов грудной клетки, связок и форм рёбер.",
               "uz": "Ko'krak qafasi bo'g'imlari, bog'lamlari va qovurg'alarning shakllarini ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/5a/35/bd/5a35bdb07676c3379c729e61d22ef11c.jpg",
             "youtube": "https://www.youtube.com/results?search_query=costovertebral+and+costosternal+anatomy"
           },
           {
@@ -212,7 +212,7 @@
               "ru": "Изучение анатомии суставов верхней конечности, движений и связок.",
               "uz": "Yuqori a'zo bo'g'imlari anatomiyasi, harakatlari va bog'lamlarini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/53/30/69/53306912118c3524d0808698354c15dc.jpg",
             "youtube": "https://www.youtube.com/results?search_query=shoulder+and+elbow+joint+anatomy"
           }
         ]
@@ -237,7 +237,7 @@
               "ru": "Изучение тазовых сочленений и строения тазобедренного сустава.",
               "uz": "Pelvis bog'lanishlari va son bo'g'imining tuzilishini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/6c/a2/11/6ca211188fbfac8880c178802b316544.jpg",
             "youtube": "https://www.youtube.com/results?search_query=hip+joint+anatomy"
           },
           {
@@ -252,7 +252,7 @@
               "ru": "Изучение суставов стопы, связок колена и голеностопа, швов черепа и ВНЧС.",
               "uz": "Oyoq bo'g'imlari, tizza va tovon bog'lamlari, bosh suvlari va TMJ haqida o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/c7/42/41/c74241b98b14c45e8ea171232032a5bf.jpg",
             "youtube": "https://www.youtube.com/results?search_query=foot+ankle+joint+anatomy"
           },
           {
@@ -267,7 +267,7 @@
               "ru": "Обзор грудных мышечных групп и диафрагмы.",
               "uz": "Ko'krak mushaklari guruhlari va diafragmani ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/67/e7/59/67e7594a5f8b584527f26f8e8d1de833.jpg",
             "youtube": "https://www.youtube.com/results?search_query=chest+muscles+anatomy"
           },
           {
@@ -282,7 +282,7 @@
               "ru": "Изучение анатомии мышц плечевого пояса и брюшной стенки.",
               "uz": "Yelka kamari va qorin mushaklari anatomiyasini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/35/ef/b7/35efb79d2b702823c871be9ecba56a8f.jpg",
             "youtube": "https://www.youtube.com/results?search_query=shoulder+girdle+and+abdominal+muscles"
           },
           {
@@ -297,7 +297,7 @@
               "ru": "Обзор слоев мышц спины и пояснично-грудной фасции.",
               "uz": "Orqa mushak qatlamlari va bel-ko'krak fasiyasini ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/98/e0/53/98e0531b05edfdea5278cd745004f90f.jpg",
             "youtube": "https://www.youtube.com/results?search_query=back+muscles+anatomy"
           },
           {
@@ -312,7 +312,7 @@
               "ru": "Изучение мышц плеча и предплечья, их начала и прикрепления.",
               "uz": "Bilak va tirsak mushaklari, ularning boshlanishi va birikmalari haqida o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/2e/07/61/2e0761694a156180e72a29ca7d621b80.jpg",
             "youtube": "https://www.youtube.com/results?search_query=arm+muscles+anatomy"
           },
           {
@@ -325,9 +325,9 @@
             "description": {
               "en": "Review the intrinsic muscles of the hand and their supporting fascia.",
               "ru": "Обзор собственных мышц кисти и их поддерживающих фасций.",
-              "uz": "Qo'lning ichki mushaklari va ularni qo'llab-quvvatlovchi fascialarni ko'rib chiqish."
+              "uz": "Qo'lning ichki mushaklari va ularни qo'llab-quvvatlovchi fascialarnи ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/2e/07/61/2e0761694a156180e72a29ca7d621b80.jpg",
             "youtube": "https://www.youtube.com/results?search_query=hand+muscles+anatomy"
           },
           {
@@ -342,7 +342,7 @@
               "ru": "Изучение мышц тазового дна и поддерживающих фасций.",
               "uz": "Tazaviy qavat mushaklari va qo'llab-quvvatlovchi fasiyani o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/0c/2f/20/0c2f207d1686cf65e54395c1ab0bb54f.jpg",
             "youtube": "https://www.youtube.com/results?search_query=pelvic+floor+muscles+anatomy"
           },
           {
@@ -357,7 +357,7 @@
               "ru": "Обзор мышечных компартментов бедра и сосудистых лакун.",
               "uz": "Son mushak kompartimenti va tomir lacunaelarini ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1525097487452-6278ff080c31?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/82/56/50/825650866d69cb31bc1495e36bf3c198.jpg",
             "youtube": "https://www.youtube.com/results?search_query=thigh+muscles+anatomy"
           },
           {
@@ -372,7 +372,7 @@
               "ru": "Изучение мышц голени и стопы и их фасций.",
               "uz": "Pastki oyoq va oyoq mushaklari hamda ularning fasiyalarini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/0b/5b/09/0b5b09248a877f6e0dc1e7b6709b389b.jpg",
             "youtube": "https://www.youtube.com/results?search_query=leg+muscles+anatomy"
           },
           {
@@ -387,7 +387,7 @@
               "ru": "Обзор анатомии мышц шеи и треугольников шеи.",
               "uz": "Bo'yin mushaklari anatomiyasi va bo'yin burchaklarini ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1549576490-b0b4831ef60a?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/a0/b7/a0/a0b7a0266e7171495a572b0317a4271a.jpg",
             "youtube": "https://www.youtube.com/results?search_query=neck+triangles+anatomy"
           },
           {
@@ -402,7 +402,7 @@
               "ru": "Изучение развития, функции и аномалий лицевых мышц.",
               "uz": "Yuz mushaklarining rivojlanishi, funksiyasi va anomaliyalarini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1513267048330-720ad4dfc72b?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/20/7a/08/207a083728f17d716673379cfc40fc66.jpg",
             "youtube": "https://www.youtube.com/results?search_query=masticatory+and+facial+muscles+anatomy"
           }
         ]
@@ -427,7 +427,7 @@
               "ru": "Изучение ротовой полости, зубов и желез.",
               "uz": "Og'iz bo'shlig'i, tishlar va bezlarni o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1550831107-1553da8c8464?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/d6/fd/da/d6fddabc0a64d24c5df34e6757c01555.jpg",
             "youtube": "https://www.youtube.com/results?search_query=oral+cavity+anatomy"
           },
           {
@@ -442,7 +442,7 @@
               "ru": "Обзор верхних пищеварительных органов и их функций.",
               "uz": "Yuquori hazm organlari va ularning funksiyalarini ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1517971071642-34a2b9de52e1?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/2d/00/d5/2d00d5c693c7fb300dcdc83887304cdf.jpg",
             "youtube": "https://www.youtube.com/results?search_query=larynx+esophagus+stomach+anatomy"
           },
           {
@@ -457,7 +457,7 @@
               "ru": "Углубите знания анатомии и функций желудка.",
               "uz": "Oshqozon anatomiyasi va funktsiyalari haqida bilimlarni chuqurlashtiring."
             },
-            "image": "https://images.unsplash.com/photo-1510574691398-7c3d111f9302?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/db/63/56/db63563a322f27323155c4c4b61606cf.jpg",
             "youtube": "https://www.youtube.com/results?search_query=stomach+anatomy+topography"
           },
           {
@@ -472,7 +472,7 @@
               "ru": "Изучение кишечного тракта, его отделов и топографии.",
               "uz": "Ichak yo'li, uning boʻlimlari va topografiyasini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/45/a6/0c/45a60c6ffc633c00b8b06af74428d23f.jpg",
             "youtube": "https://www.youtube.com/results?search_query=small+and+large+intestine+anatomy"
           },
           {
@@ -487,7 +487,7 @@
               "ru": "Обзор анатомии вспомогательных органов пищеварения.",
               "uz": "Hazm qilish yordamchi organlari anatomiyasini ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/3a/e1/10/3ae110f508a4c13847b472ca20ab1065.jpg",
             "youtube": "https://www.youtube.com/results?search_query=liver+pancreas+spleen+anatomy"
           },
           {
@@ -502,7 +502,7 @@
               "ru": "Изучение расположения органов брюшной полости и брюшины.",
               "uz": "Qorin organlarining joylashuvi va peritonni o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/35/49/9a/35499aec54448903786f0df21499f1d9.jpg",
             "youtube": "https://www.youtube.com/results?search_query=abdominal+topography+peritoneum"
           },
           {
@@ -517,7 +517,7 @@
               "ru": "Изучение верхних дыхательных путей и их органов.",
               "uz": "Yuoqori nafas yo'llari va ularning organlarini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1549576490-b0b4831ef60a?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/f5/09/b3/f509b3ea4db8e27c954dcc1a2ce6b02e.jpg",
             "youtube": "https://www.youtube.com/results?search_query=nasal+cavity+larynx+anatomy"
           },
           {
@@ -532,7 +532,7 @@
               "ru": "Обзор нижних дыхательных органов и плевральных оболочек.",
               "uz": "Pastki nafas organlari va pleura membranalarini ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1512346814607-7d7014ebb5e5?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/fa/a9/39/faa939fdd0d0eee6e94eb43b51255c93.jpg",
             "youtube": "https://www.youtube.com/results?search_query=bronchi+lungs+pleura+anatomy"
           },
           {
@@ -547,7 +547,7 @@
               "ru": "Изучение границ грудной клетки и анатомии щитовидной и паращитовидных желез.",
               "uz": "Ko'krak qafasining chegaralari va qalqonsimon hamda paratiroid anatomiyasini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/b7/0e/63/b70e63de47c9a197a9f2bd1572cd35f7.jpg",
             "youtube": "https://www.youtube.com/results?search_query=thoracic+cage+and+thyroid+anatomy"
           },
           {
@@ -562,7 +562,7 @@
               "ru": "Обзор анатомии мочевых органов и надпочечников.",
               "uz": "Siydik organlari va ustki buyrak bezlari anatomiyasini ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1496317556649-f930d733eea2?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/e3/ac/2b/e3ac2bdf7aa1e7587eda38a39015ce0c.jpg",
             "youtube": "https://www.youtube.com/results?search_query=kidney+adrenal+urinary+anatomy"
           },
           {
@@ -577,7 +577,7 @@
               "ru": "Изучение анатомии женских половых органов.",
               "uz": "Ayol jinsiy organlari anatomiyasini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1513267048330-720ad4dfc72b?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/30/bc/38/30bc38cb6caa763fc6ba9d8ec56097cd.jpg",
             "youtube": "https://www.youtube.com/results?search_query=female+reproductive+anatomy"
           },
           {
@@ -592,7 +592,7 @@
               "ru": "Изучение анатомии мужских половых органов и промежности.",
               "uz": "Erkak jinsiy organlari anatomiyasi va perineumni ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/36/f9/00/36f900b3ff2b3f6ecd60fad54fd677f1.jpg",
             "youtube": "https://www.youtube.com/results?search_query=male+reproductive+anatomy"
           }
         ]
@@ -617,7 +617,7 @@
               "ru": "Изучение слоёв сердца, камер и системы кровообращения.",
               "uz": "Yurak qatlamlari, kameralar va qon aylanish tizimini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/2e/91/df/2e91dfdbaa52785dff9d619265295220.jpg",
             "youtube": "https://www.youtube.com/results?search_query=heart+structure+and+circulation"
           },
           {
@@ -632,7 +632,7 @@
               "ru": "Обзор аорты и основных сонных артерий.",
               "uz": "Aorta va asosiy bo'yin arteriyalarini ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/b4/be/3d/b4be3ddd094763da514cd51880b2e202.jpg",
             "youtube": "https://www.youtube.com/results?search_query=aorta+and+carotid+arteries+anatomy"
           },
           {
@@ -647,7 +647,7 @@
               "ru": "Изучение внутренних сонных артерий и кровоснабжения мозга.",
               "uz": "Ichki bo'yin arteriyalari va miya qon ta'minotini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/2e/23/a5/2e23a506455fde5d13a7595dd707d434.jpg",
             "youtube": "https://www.youtube.com/results?search_query=internal+carotid+artery+brain+supply"
           },
           {
@@ -662,7 +662,7 @@
               "ru": "Обзор сосудов, питающих верхнюю часть груди и плечо.",
               "uz": "Yuoqri ko'krak va yelkani ta'minlaydigan tomirlarni ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/71/fb/49/71fb493ccdb34de3681069ecdc80d428.jpg",
             "youtube": "https://www.youtube.com/results?search_query=subclavian+axillary+artery+anatomy"
           },
           {
@@ -677,7 +677,7 @@
               "ru": "Изучение артериальной анатомии руки и кисти.",
               "uz": "Qo'l va qo'l arterial anatomiyasini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/9a/eb/73/9aeb73ae168b860ed1babefac1b95f3a.jpg",
             "youtube": "https://www.youtube.com/results?search_query=brachial+ulnar+hand+arteries+anatomy"
           },
           {
@@ -692,7 +692,7 @@
               "ru": "Обзор ветвей грудной аорты.",
               "uz": "Ko'krak aortasi filiallarini ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/8d/2e/a2/8d2ea251eff412e6f0e5791363161cd1.jpg",
             "youtube": "https://www.youtube.com/results?search_query=thoracic+aorta+branches+anatomy"
           },
           {
@@ -707,7 +707,7 @@
               "ru": "Изучение основных ветвей брюшной аорты и их анастомозов.",
               "uz": "Qorin aortasining asosiy filiallarini va ularning anastomozlarini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/a0/49/df/a049dfe8f87eff8da7c18724a4bc9bbb.jpg",
             "youtube": "https://www.youtube.com/results?search_query=abdominal+aorta+branches+anastomoses"
           },
           {
@@ -722,7 +722,7 @@
               "ru": "Изучение деления аорты на подвздошные артерии и бедренную артерию.",
               "uz": "Aorta iliak arteriyalarga va femoral arteriyaga qanday bo'linishini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/79/ef/83/79ef837fe3cba5f3ba4601f007ec49e3.jpg",
             "youtube": "https://www.youtube.com/results?search_query=iliac+and+femoral+artery+anatomy"
           },
           {
@@ -737,7 +737,7 @@
               "ru": "Изучение кровоснабжения мышц голени и коллатерального кровообращения.",
               "uz": "Oyog' mushaklarining qon ta'minoti va kollateral aylanishni o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1525097487452-6278ff080c31?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/dc/4a/e5/dc4ae5f6d52fdd04a5c6ff689f6f236d.jpg",
             "youtube": "https://www.youtube.com/results?search_query=leg+blood+supply+anatomy"
           },
           {
@@ -752,7 +752,7 @@
               "ru": "Обзор верхней венозной системы оттока.",
               "uz": "Yuoqri venoz drenaj tizimini ko'rib chiqish."
             },
-            "image": "https://images.unsplash.com/photo-1515974259527-85ae560a0d2b?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/25/c0/c5/25c0c55d4c47f029696d0c04d7dcffa3.jpg",
             "youtube": "https://www.youtube.com/results?search_query=superior+vena+cava+anatomy"
           },
           {
@@ -767,7 +767,7 @@
               "ru": "Изучение нижнего венозного оттока и портального кровообращения.",
               "uz": "Pastki venoz qaytish va portal aylanishni o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1517971071642-34a2b9de52e1?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/736x/29/92/02/299202ade7f793f8f3837393c077e696.jpg",
             "youtube": "https://www.youtube.com/results?search_query=inferior+vena+cava+portal+vein+anatomy"
           },
           {
@@ -782,7 +782,7 @@
               "ru": "Изучение лимфатических сосудов, капилляров и их функции.",
               "uz": "Limfa tomirlari, kapillyarlar va ularning funksiyasini o'rganish."
             },
-            "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?q=80&w=1200&auto=format&fit=crop",
+            "image": "https://i.pinimg.com/1200x/b1/ab/90/b1ab90e2037e96c61e8e1ee90b36b261.jpg",
             "youtube": "https://www.youtube.com/results?search_query=lymphatic+system+anatomy"
           }
         ]
@@ -827,7 +827,7 @@
               "ru": "Функциональная анатомия ЦНС, структура спинного мозга, белое и серое вещество, восходящие и нисходящие пути, спинальные рефлексы, возрастные изменения морфологии и функции спинного мозга.",
               "uz": "MAT funksional anatomiyasi, orqa miya tuzilishi, oq va kulrang modda, ko'tariluvchi va tushuvchi yo'llar, spinal reflekslar, orqa miya morfologiyasi va funksiyasining yoshga oid o'zgarishlari."
             },
-            "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format",
+            "image": "https://i.pinimg.com/736x/5f/e6/e5/5fe6e53d1438e762cdec9d68a2b49b84.jpg",
             "youtube": "https://www.youtube.com/results?search_query=spinal+cord+anatomy"
           },
           {
